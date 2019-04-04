@@ -15,6 +15,7 @@
 * Admin
   * [Builds](https://github.com/c2corg/c2c_ui/wiki/build-environment)
   * [Upgrade production](https://github.com/c2corg/c2c_ui/wiki/upgrade-prod-server)
+  * [Upgrade demo](https://github.com/c2corg/c2c_ui/wiki/Upgrade-demo-server)
 * Technicals
   * [Google SEO](https://github.com/c2corg/c2c_ui/wiki/google-search-bot)
 
