@@ -1,6 +1,6 @@
 * [Home](https://github.com/c2corg/c2c_ui/wiki)
 * [Dev environment](https://github.com/c2corg/c2c_ui/wiki/development-environment)
-* [Naming conventions]((https://github.com/c2corg/c2c_ui/wiki/naming-conventions)
+* [Naming conventions](https://github.com/c2corg/c2c_ui/wiki/naming-conventions)
 * [Internationalization](https://github.com/c2corg/c2c_ui/wiki/i18n)
 * [c2c document's types](https://github.com/c2corg/c2c_ui/wiki/document-type-folies)
 * [Good-to-knows](https://github.com/c2corg/c2c_ui/wiki/good-to-knows)
