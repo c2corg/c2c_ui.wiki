@@ -1,3 +1,6 @@
+
+## Create release on github
+
 Here the steps to release a new UI version on camptocamp.org
 
 First of all, you must create a [release](https://github.com/c2corg/c2c_ui/releases) on github. Please follow [semver](https://semver.org/) logic :
@@ -6,7 +9,15 @@ First of all, you must create a [release](https://github.com/c2corg/c2c_ui/relea
 * feature addition => increment middle number : `X.Y.Z` >> `X.Y+1.Z`
 * feature deletion, major change => increment first number : `X.Y.Z` >> `X+1.Y.Z`
 
+Please add a description, by simply copy-paste the content of this command : 
+
+```bash
+git log --pretty=oneline <last-release-id>..HEAD --no-merges
+```
+
 Then, check that docker image is ready : https://hub.docker.com/r/c2corg/c2c_ui/tags
+
+## Upgrade production server
 
 And finally, upgrade the prod server. First of all, open http://camptocamp.org:8008/stats to have a global overview of workers. Then execute this :
 
