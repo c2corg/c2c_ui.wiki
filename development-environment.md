@@ -11,7 +11,7 @@ Then, simply launch :
 vue ui
 ```
 
-On <http://localhost:8000>, you will have on-click buttons for all features :
+On <http://localhost:8000/dashboard>, you will have on-click buttons for all features :
 
 * `serve` : launch a ready-to-code server with hot reload
 * `build` : build a ready-to-deploy production site
