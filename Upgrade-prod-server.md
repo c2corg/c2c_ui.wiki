@@ -64,3 +64,7 @@ docker-compose ps
 ## Community message
 
 After a small check that everything works as expected on https://www.camptocamp.org, leave a message on https://forum.camptocamp.org/t/annonces-de-mise-a-jour-de-lui/241120. You can simply leave a message with a link to release page on Github, and put your message on wiki mode, if anybody wants to provide a user friendly communication.
+
+## Close all issues released
+
+No comment :) 
