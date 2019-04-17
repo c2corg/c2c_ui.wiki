@@ -13,3 +13,5 @@ Here is the logic you must follow :
   * add it in `<style>`part
   * always use `scoped`style
   * do not hesitate to import variables and use them
+
+Notice that bulma is not entirely included in the project. We import only parts we use. If you need to use a bulma feature not yet included, simply add it in [main.scss](https://github.com/c2corg/c2c_ui/blob/master/src/assets/sass/main.scss). By the way, before doing that, please consider the solution to write your own css, if it's easy and fast. The lighter the final bundle is, the happier the user is !
