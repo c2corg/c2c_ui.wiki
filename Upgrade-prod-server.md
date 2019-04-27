@@ -9,12 +9,6 @@ First of all, you must create a [release](https://github.com/c2corg/c2c_ui/relea
 * feature addition => increment middle number : `X.Y.Z` >> `X.Y+1.Z`
 * feature deletion, major change => increment first number : `X.Y.Z` >> `X+1.Y.Z`
 
-Please add a description, by simply copy-paste the content of this command : 
-
-```bash
-git log --pretty=oneline <last-release-id>..HEAD --no-merges
-```
-
 Then, check that docker image is ready : https://hub.docker.com/r/c2corg/c2c_ui/tags
 
 ## Upgrade production server
