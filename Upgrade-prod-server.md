@@ -9,6 +9,8 @@ First of all, you must create a [release](https://github.com/c2corg/c2c_ui/relea
 * feature addition => increment middle number : `X.Y.Z` >> `X.Y+1.Z`
 * feature deletion, major change => increment first number : `X.Y.Z` >> `X+1.Y.Z`
 
+Leave empty the description, Travis will update it with change log. You can (should) clean this log, as it may contains some noise.
+
 Then, check that docker image is ready : https://hub.docker.com/r/c2corg/c2c_ui/tags
 
 ## Upgrade production server
