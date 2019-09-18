@@ -24,7 +24,7 @@ ssh <user_id>@compose0.exoscale.infra.camptocamp.org
 # IMPORTANT : set-up env variables
 source /opt/c2corg-docker/server-list.env
 
-# Got to first UI instance
+# Go to first UI instance
 cd /opt/c2corg-docker/composition/production/ui0/
 
 # Update the version on docker-compose.yml
