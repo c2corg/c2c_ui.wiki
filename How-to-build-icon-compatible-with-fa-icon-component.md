@@ -38,4 +38,4 @@ import paragliding from '@/assets/font-awesome-custom/js/miscs/paragliding';
   <fa-icon :icon="['miscs', 'paragliding']" />
 ```
 
-# :tada:
+:tada: [See this commit as an example](https://github.com/c2corg/c2c_ui/pull/1099/commits/3ab36e20ab4844c8f9aa93312a91af6512740d64) :tada:
