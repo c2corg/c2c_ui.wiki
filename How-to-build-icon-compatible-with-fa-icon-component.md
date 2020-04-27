@@ -7,7 +7,7 @@ If font-awesome does not provide your desired icon, you can build it! Let's add 
 First of all, build you SVG icon: 
 
 * It must contains only one path
-* by contained in a 14x14 viewbox, with one unit empty border (your icon must 12x12 centered)
+* by contained in a 14x14 viewbox, and must fill as possible the available space.
 * Fill color does not matter. 
 
 As SVG editors saves files with a lot of useless precision, use a SVG size reduction tool, for instance: https://jakearchibald.github.io/svgomg/
