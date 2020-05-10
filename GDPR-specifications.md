@@ -13,7 +13,7 @@ On this picture yu see that the component called `User` (defined on `src/js/vue-
 * Key is `http://api.camptocamp.org` (FYI, the UI can use different API)
 * Value is an object with plenty of data.
 
-Search for exhaustive list [on github](<https://github.com/c2corg/c2c_ui/search?q=%22localStorage%22&unscoped_q=%22localStorage%22), or more efficient, search for "`localStorage.set`" on your IDE.
+Search for exhaustive list [on github](https://github.com/c2corg/c2c_ui/search?q=%22localStorage%22&unscoped_q=%22localStorage%22), or more efficient, search for "`localStorage.set`" on your IDE.
 
 * `src/js/vue-plugins/user.js`: save token and account data. Mandatory for connected users
 * `src/js/vue-plugins/gettext.js`: save the interface lang
@@ -59,6 +59,7 @@ The banner contains two buttons :
 * if user click on ok button without expanding the banner, defaults true values are saved.
 * for registered users, the category widget is shown on `/preferences`
 * for unregistered users, the category widget is shown ... **TO BE DECIDED**
+* the cookie life time will be 12 months
 
 ### Technical specification
 
