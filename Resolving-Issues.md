@@ -1,6 +1,4 @@
-# DRAFT
-
-An issue seems resolvable, and you feel motivated, that's great! 
+An issue seems resolvable, and you feel motivated, that's great! :tada:
 
 To ensure a good workflow, please follow these steps:
 
