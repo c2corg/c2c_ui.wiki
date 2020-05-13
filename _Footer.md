@@ -1,1 +1,1 @@
-[PR builds](https://c2corg.github.io/c2c_ui)
+[Prod](https://www.camptocamp.org) - [PR builds](https://c2corg.github.io/c2c_ui) - [HAProxy stats](http://www.camptocamp.org:8008/stats)
