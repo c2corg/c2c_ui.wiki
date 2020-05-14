@@ -65,4 +65,8 @@ The banner contains two buttons :
 
 WIP
 
+## Ressources
+
+* https://www.cnil.fr/fr/exemple-de-bandeau-cookie
+
 
