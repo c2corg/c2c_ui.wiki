@@ -3,11 +3,6 @@
 
 ## [v7.3.1](https://github.com/c2corg/c2c_ui/releases/tag/v7.3.1)
 
-### 🐞 Fixed bugs
-
-- Bug: Submitting "My Account" form fails because of forum username [#885](https://github.com/c2corg/c2c_ui/issues/885)
-- Bug: Can't use gpx file to update a region [#1088](https://github.com/c2corg/c2c_ui/issues/1088)
-
 ### ✨ New features and enhancements
 
 - Feature: Add a help link in side menu [#1069](https://github.com/c2corg/c2c_ui/issues/1069)
@@ -16,9 +11,10 @@
 - Feature: Edit length in km [#1084](https://github.com/c2corg/c2c_ui/issues/1084)
 - Feature: Add a link on waypoints : paragliding outings [#1098](https://github.com/c2corg/c2c_ui/issues/1098)
 
-### Other
+### 🐞 Fixed bugs
 
-- Near by button : use real link [#1093](https://github.com/c2corg/c2c_ui/issues/1093)
+- Bug: Submitting "My Account" form fails because of forum username [#885](https://github.com/c2corg/c2c_ui/issues/885)
+- Bug: Can't use gpx file to update a region [#1088](https://github.com/c2corg/c2c_ui/issues/1088)
 
 ###  🏗 Chores
 
@@ -35,6 +31,10 @@
 - Bump blueimp-load-image from 2.30.0 to 2.31.0 [#1064](https://github.com/c2corg/c2c_ui/pull/1064)
 - Bump snyk from 1.305.0 to 1.305.1 [#1063](https://github.com/c2corg/c2c_ui/pull/1063)
 - Bump blueimp-load-image from 2.28.0 to 2.30.0 [#1062](https://github.com/c2corg/c2c_ui/pull/1062)
+
+### Other
+
+- Near by button : use real link [#1093](https://github.com/c2corg/c2c_ui/issues/1093)
 
 ## [v7.3.0](https://github.com/c2corg/c2c_ui/releases/tag/v7.3.0)
 
@@ -125,17 +125,17 @@
 
 ## [v7.2.1](https://github.com/c2corg/c2c_ui/releases/tag/v7.2.1)
 
-### Other
+### ✨ New features and enhancements
 
-- Feature: Remove entry "My mailing lists" in the user menu [#884](https://github.com/c2corg/c2c_ui/issues/884)
+- Add facebook metadata [#915](https://github.com/c2corg/c2c_ui/issues/915)
 
 ### 🐞 Fixed bugs
 
 - Bug: Biodiv description is not interpreted [#904](https://github.com/c2corg/c2c_ui/issues/904)
 
-### ✨ New features and enhancements
+### Other
 
-- Add facebook metadata [#915](https://github.com/c2corg/c2c_ui/issues/915)
+- Feature: Remove entry "My mailing lists" in the user menu [#884](https://github.com/c2corg/c2c_ui/issues/884)
 
 ## [v7.2.0](https://github.com/c2corg/c2c_ui/releases/tag/v7.2.0)
 
@@ -184,11 +184,6 @@
 - Xreport: show associated documents [#774](https://github.com/c2corg/c2c_ui/issues/774)
 - Bad automatic change of main WP when we edit a route [#775](https://github.com/c2corg/c2c_ui/issues/775)
 
-### Other
-
-- Missing confirmation message when requesting a new password [#777](https://github.com/c2corg/c2c_ui/issues/777)
-- Feature: Add a button : Report an issue  [#787](https://github.com/c2corg/c2c_ui/issues/787)
-
 ###  🏗 Chores
 
 - Update vue-slider-component to the latest version 🚀 [#797](https://github.com/c2corg/c2c_ui/pull/797)
@@ -201,7 +196,18 @@
 - Update xml2js to the latest version 🚀 [#773](https://github.com/c2corg/c2c_ui/pull/773)
 - Update cross-env to the latest version 🚀 [#772](https://github.com/c2corg/c2c_ui/pull/772)
 
+### Other
+
+- Missing confirmation message when requesting a new password [#777](https://github.com/c2corg/c2c_ui/issues/777)
+- Feature: Add a button : Report an issue  [#787](https://github.com/c2corg/c2c_ui/issues/787)
+
 ## [v7.1.0](https://github.com/c2corg/c2c_ui/releases/tag/v7.1.0)
+
+### ✨ New features and enhancements
+
+- Show filtered waypoint on map [#407](https://github.com/c2corg/c2c_ui/issues/407)
+- Better display of image timestamp [#755](https://github.com/c2corg/c2c_ui/issues/755)
+- Set main waypoint from first found if not specified [#759](https://github.com/c2corg/c2c_ui/issues/759)
 
 ### 🐞 Fixed bugs
 
@@ -211,21 +217,15 @@
 - Nearby button is missing on some areas [#739](https://github.com/c2corg/c2c_ui/issues/739)
 - Mention - Invalid date - on outing preview [#749](https://github.com/c2corg/c2c_ui/issues/749)
 
-### ✨ New features and enhancements
-
-- Show filtered waypoint on map [#407](https://github.com/c2corg/c2c_ui/issues/407)
-- Better display of image timestamp [#755](https://github.com/c2corg/c2c_ui/issues/755)
-- Set main waypoint from first found if not specified [#759](https://github.com/c2corg/c2c_ui/issues/759)
-
-### Other
-
-- Add unit (days) on duration field on edit forms [#741](https://github.com/c2corg/c2c_ui/issues/741)
-
 ###  🏗 Chores
 
 - Update vue-analytics to the latest version 🚀 [#744](https://github.com/c2corg/c2c_ui/pull/744)
 - Update d3 to the latest version 🚀 [#745](https://github.com/c2corg/c2c_ui/pull/745)
 - Update sass-loader to the latest version 🚀 [#733](https://github.com/c2corg/c2c_ui/pull/733)
+
+### Other
+
+- Add unit (days) on duration field on edit forms [#741](https://github.com/c2corg/c2c_ui/issues/741)
 
 ## [v7.0.10](https://github.com/c2corg/c2c_ui/releases/tag/v7.0.10)
 
@@ -266,10 +266,6 @@
 
 ## [v7.0.9](https://github.com/c2corg/c2c_ui/releases/tag/v7.0.9)
 
-### Other
-
-- Add some explaination in edition forms' headers [#369](https://github.com/c2corg/c2c_ui/issues/369)
-
 ### ✨ New features and enhancements
 
 - Center map on associated item on creation form [#411](https://github.com/c2corg/c2c_ui/issues/411)
@@ -280,6 +276,10 @@
 - No check on forum pseudo modification [#600](https://github.com/c2corg/c2c_ui/issues/600)
 - Forums' icons on feed can be reduced [#610](https://github.com/c2corg/c2c_ui/issues/610)
 - Add .lazy on v-model directives on InputConditionLevels [#612](https://github.com/c2corg/c2c_ui/issues/612)
+
+### Other
+
+- Add some explaination in edition forms' headers [#369](https://github.com/c2corg/c2c_ui/issues/369)
 
 ## [v7.0.8](https://github.com/c2corg/c2c_ui/releases/tag/v7.0.8)
 
@@ -310,13 +310,6 @@
 
 ## [v7.0.7](https://github.com/c2corg/c2c_ui/releases/tag/v7.0.7)
 
-### Other
-
-- Order activities in cards [#371](https://github.com/c2corg/c2c_ui/issues/371)
-- Ellipsis on left column links [#413](https://github.com/c2corg/c2c_ui/issues/413)
-- Elevation profile tooltip: altitude should be rounded [#439](https://github.com/c2corg/c2c_ui/issues/439)
-- Use a darker font for units on inputs [#456](https://github.com/c2corg/c2c_ui/issues/456)
-
 ### ✨ New features and enhancements
 
 - More userfriendly title for outings in the associations's form [#480](https://github.com/c2corg/c2c_ui/issues/480)
@@ -329,15 +322,14 @@
 
 - Activate my preferences does not work anymore [#550](https://github.com/c2corg/c2c_ui/issues/550)
 
+### Other
+
+- Order activities in cards [#371](https://github.com/c2corg/c2c_ui/issues/371)
+- Ellipsis on left column links [#413](https://github.com/c2corg/c2c_ui/issues/413)
+- Elevation profile tooltip: altitude should be rounded [#439](https://github.com/c2corg/c2c_ui/issues/439)
+- Use a darker font for units on inputs [#456](https://github.com/c2corg/c2c_ui/issues/456)
+
 ## [v7.0.6](https://github.com/c2corg/c2c_ui/releases/tag/v7.0.6)
-
-### 🐞 Fixed bugs
-
-- Modérator : merging pop up [#483](https://github.com/c2corg/c2c_ui/issues/483)
-- Vertical scroll location is lost on navigation [#505](https://github.com/c2corg/c2c_ui/issues/505)
-- Fix L# layout on mobile [#506](https://github.com/c2corg/c2c_ui/issues/506)
-- Handle hash in whatsnew view [#520](https://github.com/c2corg/c2c_ui/issues/520)
-- Add delete button for normal users on personal contents [#525](https://github.com/c2corg/c2c_ui/issues/525)
 
 ### ✨ New features and enhancements
 
@@ -346,6 +338,14 @@
 - Main waypoint helpers [#507](https://github.com/c2corg/c2c_ui/issues/507)
 - On auth page, auto focus on name's input [#528](https://github.com/c2corg/c2c_ui/issues/528)
 - Add GPX/KML upload button on waypoints [#531](https://github.com/c2corg/c2c_ui/issues/531)
+
+### 🐞 Fixed bugs
+
+- Modérator : merging pop up [#483](https://github.com/c2corg/c2c_ui/issues/483)
+- Vertical scroll location is lost on navigation [#505](https://github.com/c2corg/c2c_ui/issues/505)
+- Fix L# layout on mobile [#506](https://github.com/c2corg/c2c_ui/issues/506)
+- Handle hash in whatsnew view [#520](https://github.com/c2corg/c2c_ui/issues/520)
+- Add delete button for normal users on personal contents [#525](https://github.com/c2corg/c2c_ui/issues/525)
 
 ###  🏗 Chores
 
@@ -393,10 +393,9 @@
 
 ## [v7.0.3](https://github.com/c2corg/c2c_ui/releases/tag/v7.0.3)
 
-### Other
+### ✨ New features and enhancements
 
-- Show  associated images on image view [#396](https://github.com/c2corg/c2c_ui/issues/396)
-- Migrate documentation on wiki [#428](https://github.com/c2corg/c2c_ui/issues/428)
+- Map layers titles are not translated [#450](https://github.com/c2corg/c2c_ui/issues/450)
 
 ### 🐞 Fixed bugs
 
@@ -411,9 +410,10 @@
 - Set h1 tag on main title [#461](https://github.com/c2corg/c2c_ui/issues/461)
 - On markdwon editor, leave fullscreen button does not have the good title [#462](https://github.com/c2corg/c2c_ui/issues/462)
 
-### ✨ New features and enhancements
+### Other
 
-- Map layers titles are not translated [#450](https://github.com/c2corg/c2c_ui/issues/450)
+- Show  associated images on image view [#396](https://github.com/c2corg/c2c_ui/issues/396)
+- Migrate documentation on wiki [#428](https://github.com/c2corg/c2c_ui/issues/428)
 
 ## [v7.0.2](https://github.com/c2corg/c2c_ui/releases/tag/v7.0.2)
 
