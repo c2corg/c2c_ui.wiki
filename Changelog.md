@@ -1,6 +1,42 @@
 
 # Changelog
 
+## [v7.4.0](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.0)
+
+### ✨ New features and enhancements
+
+- Add IGN map for Spain [#1082](https://github.com/c2corg/c2c_ui/issues/1082)
+- Feature: Revamp completness field [#1108](https://github.com/c2corg/c2c_ui/issues/1108)
+- Handle Paragliding rating [#1110](https://github.com/c2corg/c2c_ui/issues/1110)
+- Austria maps [#1111](https://github.com/c2corg/c2c_ui/issues/1111)
+- Feature: add visual infobox while mouse flyover icons on the MAP [#1129](https://github.com/c2corg/c2c_ui/issues/1129)
+- Feature: rename button "Continue the discussion" when too many comments in a document [#1157](https://github.com/c2corg/c2c_ui/issues/1157)
+- Map controls enhancements [#1124](https://github.com/c2corg/c2c_ui/pull/1124)
+
+### 🐞 Fixed bugs
+
+- Bug: YETI form validation [#1136](https://github.com/c2corg/c2c_ui/issues/1136)
+- Bug: distance in km displayed in meters [VTT] [#1140](https://github.com/c2corg/c2c_ui/issues/1140)
+- Bug: PR builds are broken [#1142](https://github.com/c2corg/c2c_ui/issues/1142)
+- Fix box shadow [#1149](https://github.com/c2corg/c2c_ui/issues/1149)
+- Bug: whatsnew page title is not translated [#1205](https://github.com/c2corg/c2c_ui/issues/1205)
+- Bug: rotation information from EXIF data isn't taken into account anymore [#1213](https://github.com/c2corg/c2c_ui/issues/1213)
+- Bug: uploaded image size is not restricted [#1214](https://github.com/c2corg/c2c_ui/issues/1214)
+- Bug: "big" images are not resized [#1224](https://github.com/c2corg/c2c_ui/issues/1224)
+- Design differences on fresh install [#1233](https://github.com/c2corg/c2c_ui/issues/1233)
+- Fix CSS problems introduced either with Bulma or Vue CLI updates [#1255](https://github.com/c2corg/c2c_ui/pull/1255)
+
+###  🏗 Chores
+
+- Switch to Github Actions [#1160](https://github.com/c2corg/c2c_ui/issues/1160)
+- update eslint [#1223](https://github.com/c2corg/c2c_ui/pull/1223)
+- Upgrade to vue-cli 4.4.4 [#1222](https://github.com/c2corg/c2c_ui/pull/1222)
+- chore: sort imports with eslint [#1210](https://github.com/c2corg/c2c_ui/pull/1210)
+- update ag-grid to version 23.2.0 [#1208](https://github.com/c2corg/c2c_ui/pull/1208)
+- [Security] Bump websocket-extensions from 0.1.3 to 0.1.4 [#1200](https://github.com/c2corg/c2c_ui/pull/1200)
+- Use prettier for formatting [#1091](https://github.com/c2corg/c2c_ui/pull/1091)
+- Create automatic changelog on release publication [#1158](https://github.com/c2corg/c2c_ui/pull/1158)
+
 ## [v7.3.1](https://github.com/c2corg/c2c_ui/releases/tag/v7.3.1)
 
 ### ✨ New features and enhancements
@@ -16,112 +52,15 @@
 - Bug: Submitting "My Account" form fails because of forum username [#885](https://github.com/c2corg/c2c_ui/issues/885)
 - Bug: Can't use gpx file to update a region [#1088](https://github.com/c2corg/c2c_ui/issues/1088)
 
-###  🏗 Chores
-
-- Bump snyk from 1.311.0 to 1.313.1 [#1100](https://github.com/c2corg/c2c_ui/pull/1100)
-- Bump snyk from 1.310.0 to 1.311.0 [#1097](https://github.com/c2corg/c2c_ui/pull/1097)
-- Bump snyk from 1.309.0 to 1.310.0 [#1085](https://github.com/c2corg/c2c_ui/pull/1085)
-- Bump node-sass from 4.13.1 to 4.14.0 [#1086](https://github.com/c2corg/c2c_ui/pull/1086)
-- Bump snyk from 1.307.0 to 1.309.0 [#1080](https://github.com/c2corg/c2c_ui/pull/1080)
-- Bump snyk from 1.306.0 to 1.307.0 [#1079](https://github.com/c2corg/c2c_ui/pull/1079)
-- Bump d3 from 5.15.1 to 5.16.0 [#1076](https://github.com/c2corg/c2c_ui/pull/1076)
-- Bump snyk from 1.305.1 to 1.306.0 [#1074](https://github.com/c2corg/c2c_ui/pull/1074)
-- Bump vue-slider-component from 3.1.1 to 3.1.2 [#1072](https://github.com/c2corg/c2c_ui/pull/1072)
-- Bump webpack-bundle-analyzer from 3.6.1 to 3.7.0 [#1068](https://github.com/c2corg/c2c_ui/pull/1068)
-- Bump blueimp-load-image from 2.30.0 to 2.31.0 [#1064](https://github.com/c2corg/c2c_ui/pull/1064)
-- Bump snyk from 1.305.0 to 1.305.1 [#1063](https://github.com/c2corg/c2c_ui/pull/1063)
-- Bump blueimp-load-image from 2.28.0 to 2.30.0 [#1062](https://github.com/c2corg/c2c_ui/pull/1062)
-
 ### Other
 
 - Near by button : use real link [#1093](https://github.com/c2corg/c2c_ui/issues/1093)
 
 ## [v7.3.0](https://github.com/c2corg/c2c_ui/releases/tag/v7.3.0)
 
-###  🏗 Chores
-
-- Bump d3 from 5.15.0 to 5.15.1 [#1051](https://github.com/c2corg/c2c_ui/pull/1051)
-- Bump angular-gettext-tools from 2.5.2 to 2.5.3 [#1049](https://github.com/c2corg/c2c_ui/pull/1049)
-- Bump webpack-bundle-analyzer from 3.6.0 to 3.6.1 [#1038](https://github.com/c2corg/c2c_ui/pull/1038)
-- Bump angular-gettext-tools from 2.5.1 to 2.5.2 [#1037](https://github.com/c2corg/c2c_ui/pull/1037)
-- Bump vue-property-decorator from 8.3.0 to 8.4.1 [#1036](https://github.com/c2corg/c2c_ui/pull/1036)
-- Bump vue-slider-component from 3.1.0 to 3.1.1 [#1031](https://github.com/c2corg/c2c_ui/pull/1031)
-- Bump vue-recaptcha from 1.2.0 to 1.3.0 [#1032](https://github.com/c2corg/c2c_ui/pull/1032)
-- Bump node-sass from 4.13.0 to 4.13.1 [#1028](https://github.com/c2corg/c2c_ui/pull/1028)
-- Bump axios from 0.19.1 to 0.19.2 [#1026](https://github.com/c2corg/c2c_ui/pull/1026)
-- Bump file-saver from 2.0.1 to 2.0.2 [#1022](https://github.com/c2corg/c2c_ui/pull/1022)
-- Bump sass-loader from 8.0.0 to 8.0.2 [#1024](https://github.com/c2corg/c2c_ui/pull/1024)
-- Update cross-env to the latest version 🚀 [#1019](https://github.com/c2corg/c2c_ui/pull/1019)
-- Update snyk to the latest version 🚀 [#1018](https://github.com/c2corg/c2c_ui/pull/1018)
-- Update snyk to the latest version 🚀 [#1016](https://github.com/c2corg/c2c_ui/pull/1016)
-- Update cross-env to the latest version 🚀 [#1017](https://github.com/c2corg/c2c_ui/pull/1017)
-- Update snyk to the latest version 🚀 [#1015](https://github.com/c2corg/c2c_ui/pull/1015)
-- Update snyk to the latest version 🚀 [#1010](https://github.com/c2corg/c2c_ui/pull/1010)
-- Update snyk to the latest version 🚀 [#1009](https://github.com/c2corg/c2c_ui/pull/1009)
-- Update snyk to the latest version 🚀 [#1006](https://github.com/c2corg/c2c_ui/pull/1006)
-- Update snyk to the latest version 🚀 [#1003](https://github.com/c2corg/c2c_ui/pull/1003)
-- Update snyk to the latest version 🚀 [#999](https://github.com/c2corg/c2c_ui/pull/999)
-- Update snyk to the latest version 🚀 [#998](https://github.com/c2corg/c2c_ui/pull/998)
-- Update @fortawesome/fontawesome-free to the latest version 🚀 [#996](https://github.com/c2corg/c2c_ui/pull/996)
-- Update fortawesome to the latest version 🚀 [#997](https://github.com/c2corg/c2c_ui/pull/997)
-- Update snyk to the latest version 🚀 [#991](https://github.com/c2corg/c2c_ui/pull/991)
-- Update snyk to the latest version 🚀 [#990](https://github.com/c2corg/c2c_ui/pull/990)
-- Update snyk to the latest version 🚀 [#989](https://github.com/c2corg/c2c_ui/pull/989)
-- Update snyk to the latest version 🚀 [#988](https://github.com/c2corg/c2c_ui/pull/988)
-- Update snyk to the latest version 🚀 [#983](https://github.com/c2corg/c2c_ui/pull/983)
-- Update snyk to the latest version 🚀 [#982](https://github.com/c2corg/c2c_ui/pull/982)
-- Update snyk to the latest version 🚀 [#981](https://github.com/c2corg/c2c_ui/pull/981)
-- Update snyk to the latest version 🚀 [#980](https://github.com/c2corg/c2c_ui/pull/980)
-- Update snyk to the latest version 🚀 [#979](https://github.com/c2corg/c2c_ui/pull/979)
-- Update snyk to the latest version 🚀 [#978](https://github.com/c2corg/c2c_ui/pull/978)
-- Update snyk to the latest version 🚀 [#977](https://github.com/c2corg/c2c_ui/pull/977)
-- Update snyk to the latest version 🚀 [#976](https://github.com/c2corg/c2c_ui/pull/976)
-- Update snyk to the latest version 🚀 [#975](https://github.com/c2corg/c2c_ui/pull/975)
-- Update snyk to the latest version 🚀 [#974](https://github.com/c2corg/c2c_ui/pull/974)
-- Update cross-env to the latest version 🚀 [#973](https://github.com/c2corg/c2c_ui/pull/973)
-- Update snyk to the latest version 🚀 [#970](https://github.com/c2corg/c2c_ui/pull/970)
-- Update vue-analytics to the latest version 🚀 [#966](https://github.com/c2corg/c2c_ui/pull/966)
-- Update vue-analytics to the latest version 🚀 [#965](https://github.com/c2corg/c2c_ui/pull/965)
-- Update axios to the latest version 🚀 [#964](https://github.com/c2corg/c2c_ui/pull/964)
-
 ## [v7.2.3](https://github.com/c2corg/c2c_ui/releases/tag/v7.2.3)
 
-###  🏗 Chores
-
-- Update d3 to the latest version 🚀 [#954](https://github.com/c2corg/c2c_ui/pull/954)
-- Update snyk to the latest version 🚀 [#953](https://github.com/c2corg/c2c_ui/pull/953)
-- Update vue-analytics to the latest version 🚀 [#952](https://github.com/c2corg/c2c_ui/pull/952)
-- Update snyk to the latest version 🚀 [#946](https://github.com/c2corg/c2c_ui/pull/946)
-- Update blueimp-load-image to the latest version 🚀 [#944](https://github.com/c2corg/c2c_ui/pull/944)
-- Update snyk to the latest version 🚀 [#941](https://github.com/c2corg/c2c_ui/pull/941)
-- Update blueimp-load-image to the latest version 🚀 [#943](https://github.com/c2corg/c2c_ui/pull/943)
-- Update xml2js to the latest version 🚀 [#939](https://github.com/c2corg/c2c_ui/pull/939)
-- Update snyk to the latest version 🚀 [#936](https://github.com/c2corg/c2c_ui/pull/936)
-- Update @fortawesome/vue-fontawesome to the latest version 🚀 [#925](https://github.com/c2corg/c2c_ui/pull/925)
-- Update ag-grid-community to the latest version 🚀 [#927](https://github.com/c2corg/c2c_ui/pull/927)
-- Update ag-grid-vue to the latest version 🚀 [#928](https://github.com/c2corg/c2c_ui/pull/928)
-- Update vue-analytics to the latest version 🚀 [#932](https://github.com/c2corg/c2c_ui/pull/932)
-- Update vue-analytics to the latest version 🚀 [#930](https://github.com/c2corg/c2c_ui/pull/930)
-- Update snyk to the latest version 🚀 [#929](https://github.com/c2corg/c2c_ui/pull/929)
-- Update vue-analytics to the latest version 🚀 [#923](https://github.com/c2corg/c2c_ui/pull/923)
-- Update snyk to the latest version 🚀 [#924](https://github.com/c2corg/c2c_ui/pull/924)
-- Update snyk to the latest version 🚀 [#922](https://github.com/c2corg/c2c_ui/pull/922)
-- Update snyk to the latest version 🚀 [#920](https://github.com/c2corg/c2c_ui/pull/920)
-- Update @fortawesome/fontawesome-free to the latest version 🚀 [#917](https://github.com/c2corg/c2c_ui/pull/917)
-- Update fortawesome to the latest version 🚀 [#918](https://github.com/c2corg/c2c_ui/pull/918)
-- Update vue-analytics to the latest version 🚀 [#916](https://github.com/c2corg/c2c_ui/pull/916)
-- Update vue-slider-component to the latest version 🚀 [#914](https://github.com/c2corg/c2c_ui/pull/914)
-- Update vue-slider-component to the latest version 🚀 [#909](https://github.com/c2corg/c2c_ui/pull/909)
-
 ## [v7.2.2](https://github.com/c2corg/c2c_ui/releases/tag/v7.2.2)
-
-###  🏗 Chores
-
-- Update snyk to the latest version 🚀 [#894](https://github.com/c2corg/c2c_ui/pull/894)
-- Update snyk to the latest version 🚀 [#892](https://github.com/c2corg/c2c_ui/pull/892)
-- Update snyk to the latest version 🚀 [#889](https://github.com/c2corg/c2c_ui/pull/889)
-- Update d3 to the latest version 🚀 [#886](https://github.com/c2corg/c2c_ui/pull/886)
-- Update snyk to the latest version 🚀 [#883](https://github.com/c2corg/c2c_ui/pull/883)
 
 ## [v7.2.1](https://github.com/c2corg/c2c_ui/releases/tag/v7.2.1)
 
@@ -147,25 +86,6 @@
 
 - Keep anchors in links [#877](https://github.com/c2corg/c2c_ui/issues/877)
 
-###  🏗 Chores
-
-- Update vue-slider-component to the latest version 🚀 [#866](https://github.com/c2corg/c2c_ui/pull/866)
-- Update vue-analytics to the latest version 🚀 [#869](https://github.com/c2corg/c2c_ui/pull/869)
-- Update snyk to the latest version 🚀 [#868](https://github.com/c2corg/c2c_ui/pull/868)
-- Update vue-analytics to the latest version 🚀 [#864](https://github.com/c2corg/c2c_ui/pull/864)
-- Update vue-analytics to the latest version 🚀 [#862](https://github.com/c2corg/c2c_ui/pull/862)
-- Update ag-grid-vue to the latest version 🚀 [#851](https://github.com/c2corg/c2c_ui/pull/851)
-- Update ag-grid-community to the latest version 🚀 [#850](https://github.com/c2corg/c2c_ui/pull/850)
-- Update vue-analytics to the latest version 🚀 [#858](https://github.com/c2corg/c2c_ui/pull/858)
-- Update angular-gettext-tools to the latest version 🚀 [#835](https://github.com/c2corg/c2c_ui/pull/835)
-- Update node-sass to the latest version 🚀 [#828](https://github.com/c2corg/c2c_ui/pull/828)
-- Update snyk to the latest version 🚀 [#840](https://github.com/c2corg/c2c_ui/pull/840)
-- Update vue-slider-component to the latest version 🚀 [#837](https://github.com/c2corg/c2c_ui/pull/837)
-- Update snyk to the latest version 🚀 [#834](https://github.com/c2corg/c2c_ui/pull/834)
-- Update snyk to the latest version 🚀 [#833](https://github.com/c2corg/c2c_ui/pull/833)
-- Update snyk to the latest version 🚀 [#821](https://github.com/c2corg/c2c_ui/pull/821)
-- Update webpack-bundle-analyzer to the latest version 🚀 [#815](https://github.com/c2corg/c2c_ui/pull/815)
-
 ## [v7.1.2](https://github.com/c2corg/c2c_ui/releases/tag/v7.1.2)
 
 ### 🐞 Fixed bugs
@@ -183,18 +103,6 @@
 
 - Xreport: show associated documents [#774](https://github.com/c2corg/c2c_ui/issues/774)
 - Bad automatic change of main WP when we edit a route [#775](https://github.com/c2corg/c2c_ui/issues/775)
-
-###  🏗 Chores
-
-- Update vue-slider-component to the latest version 🚀 [#797](https://github.com/c2corg/c2c_ui/pull/797)
-- Update cross-env to the latest version 🚀 [#802](https://github.com/c2corg/c2c_ui/pull/802)
-- Update webpack-bundle-analyzer to the latest version 🚀 [#794](https://github.com/c2corg/c2c_ui/pull/794)
-- Update webpack-bundle-analyzer to the latest version 🚀 [#784](https://github.com/c2corg/c2c_ui/pull/784)
-- Update webpack-bundle-analyzer to the latest version 🚀 [#778](https://github.com/c2corg/c2c_ui/pull/778)
-- Update cross-env to the latest version 🚀 [#779](https://github.com/c2corg/c2c_ui/pull/779)
-- Update d3 to the latest version 🚀 [#776](https://github.com/c2corg/c2c_ui/pull/776)
-- Update xml2js to the latest version 🚀 [#773](https://github.com/c2corg/c2c_ui/pull/773)
-- Update cross-env to the latest version 🚀 [#772](https://github.com/c2corg/c2c_ui/pull/772)
 
 ### Other
 
@@ -217,12 +125,6 @@
 - Nearby button is missing on some areas [#739](https://github.com/c2corg/c2c_ui/issues/739)
 - Mention - Invalid date - on outing preview [#749](https://github.com/c2corg/c2c_ui/issues/749)
 
-###  🏗 Chores
-
-- Update vue-analytics to the latest version 🚀 [#744](https://github.com/c2corg/c2c_ui/pull/744)
-- Update d3 to the latest version 🚀 [#745](https://github.com/c2corg/c2c_ui/pull/745)
-- Update sass-loader to the latest version 🚀 [#733](https://github.com/c2corg/c2c_ui/pull/733)
-
 ### Other
 
 - Add unit (days) on duration field on edit forms [#741](https://github.com/c2corg/c2c_ui/issues/741)
@@ -235,34 +137,6 @@
 - No modification button on Xreport [#702](https://github.com/c2corg/c2c_ui/issues/702)
 - Edit button is visible when document is protected [#715](https://github.com/c2corg/c2c_ui/issues/715)
 - Snyk breaks dev env [#717](https://github.com/c2corg/c2c_ui/issues/717)
-
-###  🏗 Chores
-
-- Update angular-gettext-tools to the latest version 🚀 [#718](https://github.com/c2corg/c2c_ui/pull/718)
-- Update webpack-bundle-analyzer to the latest version 🚀 [#721](https://github.com/c2corg/c2c_ui/pull/721)
-- Update snyk to the latest version 🚀 [#716](https://github.com/c2corg/c2c_ui/pull/716)
-- Update snyk to the latest version 🚀 [#714](https://github.com/c2corg/c2c_ui/pull/714)
-- Update snyk to the latest version 🚀 [#711](https://github.com/c2corg/c2c_ui/pull/711)
-- Update vue-router to the latest version 🚀 [#694](https://github.com/c2corg/c2c_ui/pull/694)
-- Update angular-gettext-tools to the latest version 🚀 [#700](https://github.com/c2corg/c2c_ui/pull/700)
-- Update snyk to the latest version 🚀 [#707](https://github.com/c2corg/c2c_ui/pull/707)
-- Update snyk to the latest version 🚀 [#706](https://github.com/c2corg/c2c_ui/pull/706)
-- Update bulma-checkradio to the latest version 🚀 [#681](https://github.com/c2corg/c2c_ui/pull/681)
-- Update @fortawesome/fontawesome-free to the latest version 🚀 [#657](https://github.com/c2corg/c2c_ui/pull/657)
-- Update @fortawesome/free-brands-svg-icons to the latest version 🚀 [#658](https://github.com/c2corg/c2c_ui/pull/658)
-- Update snyk to the latest version 🚀 [#683](https://github.com/c2corg/c2c_ui/pull/683)
-- Update snyk to the latest version 🚀 [#678](https://github.com/c2corg/c2c_ui/pull/678)
-- Update snyk to the latest version 🚀 [#677](https://github.com/c2corg/c2c_ui/pull/677)
-- Update snyk to the latest version 🚀 [#673](https://github.com/c2corg/c2c_ui/pull/673)
-- Update snyk to the latest version 🚀 [#672](https://github.com/c2corg/c2c_ui/pull/672)
-- Update snyk to the latest version 🚀 [#671](https://github.com/c2corg/c2c_ui/pull/671)
-- Update snyk to the latest version 🚀 [#670](https://github.com/c2corg/c2c_ui/pull/670)
-- Update snyk to the latest version 🚀 [#667](https://github.com/c2corg/c2c_ui/pull/667)
-- Update snyk to the latest version 🚀 [#665](https://github.com/c2corg/c2c_ui/pull/665)
-- Update snyk to the latest version 🚀 [#660](https://github.com/c2corg/c2c_ui/pull/660)
-- Update axios to the latest version 🚀 [#651](https://github.com/c2corg/c2c_ui/pull/651)
-- Update ol to the latest version 🚀 [#646](https://github.com/c2corg/c2c_ui/pull/646)
-- Update snyk to the latest version 🚀 [#633](https://github.com/c2corg/c2c_ui/pull/633)
 
 ## [v7.0.9](https://github.com/c2corg/c2c_ui/releases/tag/v7.0.9)
 
@@ -304,10 +178,6 @@
 - Use distinct translations for snow quality and quantity ratings as opposed to condition ratings [#570](https://github.com/c2corg/c2c_ui/issues/570)
 - GPX/KML cannot be downloaded for waypoints [#580](https://github.com/c2corg/c2c_ui/issues/580)
 
-###  🏗 Chores
-
-- Update vue-router to the latest version 🚀 [#558](https://github.com/c2corg/c2c_ui/pull/558)
-
 ## [v7.0.7](https://github.com/c2corg/c2c_ui/releases/tag/v7.0.7)
 
 ### ✨ New features and enhancements
@@ -347,13 +217,6 @@
 - Handle hash in whatsnew view [#520](https://github.com/c2corg/c2c_ui/issues/520)
 - Add delete button for normal users on personal contents [#525](https://github.com/c2corg/c2c_ui/issues/525)
 
-###  🏗 Chores
-
-- Update webpack-bundle-analyzer to the latest version 🚀 [#536](https://github.com/c2corg/c2c_ui/pull/536)
-- Update webpack-bundle-analyzer to the latest version 🚀 [#535](https://github.com/c2corg/c2c_ui/pull/535)
-- Update vue-router to the latest version 🚀 [#490](https://github.com/c2corg/c2c_ui/pull/490)
-- Update webpack-bundle-analyzer to the latest version 🚀 [#519](https://github.com/c2corg/c2c_ui/pull/519)
-
 ## [v7.0.5](https://github.com/c2corg/c2c_ui/releases/tag/v7.0.5)
 
 ### ✨ New features and enhancements
@@ -371,10 +234,6 @@
 - Default quality for images must be medium [#510](https://github.com/c2corg/c2c_ui/issues/510)
 - Image category is not saved [#511](https://github.com/c2corg/c2c_ui/issues/511)
 
-###  🏗 Chores
-
-- Update blueimp-load-image to the latest version 🚀 [#479](https://github.com/c2corg/c2c_ui/pull/479)
-
 ## [v7.0.4](https://github.com/c2corg/c2c_ui/releases/tag/v7.0.4)
 
 ### 🐞 Fixed bugs
@@ -386,10 +245,6 @@
 - Markdown editor, on fullscreen, last two lines are not visible [#468](https://github.com/c2corg/c2c_ui/issues/468)
 - Show associated images on map [#469](https://github.com/c2corg/c2c_ui/issues/469)
 - CSS for documents' comments : quote is not displayed as a quote [#470](https://github.com/c2corg/c2c_ui/issues/470)
-
-###  🏗 Chores
-
-- Update webpack-bundle-analyzer to the latest version 🚀 [#482](https://github.com/c2corg/c2c_ui/pull/482)
 
 ## [v7.0.3](https://github.com/c2corg/c2c_ui/releases/tag/v7.0.3)
 
