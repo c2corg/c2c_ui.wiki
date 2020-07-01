@@ -1,6 +1,22 @@
 
 # Changelog
 
+## [v7.4.1](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.1)
+
+### ✨ New features and enhancements
+
+- Enhancement: border consistency [#1266](https://github.com/c2corg/c2c_ui/issues/1266)
+
+### 🐞 Fixed bugs
+
+- After selecting an autocomplete entry, the field should be cleared [#1078](https://github.com/c2corg/c2c_ui/issues/1078)
+- [Transifex] Waypoints bivouac and number of sleeping places [#1123](https://github.com/c2corg/c2c_ui/issues/1123)
+- Bug: map recenter do not work for Chinese UI [#1188](https://github.com/c2corg/c2c_ui/issues/1188)
+- Bug: link to paragliding outings in a waypoint is incorrect [#1258](https://github.com/c2corg/c2c_ui/issues/1258)
+- Bug: map not shown in diff view [#1260](https://github.com/c2corg/c2c_ui/issues/1260)
+- Bug: association cards on mobile [#1267](https://github.com/c2corg/c2c_ui/issues/1267)
+- Bug: multiline gettext entries are not extracted for i18n [#1272](https://github.com/c2corg/c2c_ui/issues/1272)
+
 ## [v7.4.0](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.0)
 
 ### ✨ New features and enhancements
