@@ -1,6 +1,20 @@
 
 # Changelog
 
+## [v7.4.3](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.3)
+
+### 🐞 Fixed bugs
+
+- Bug: ol map not usable with Firefox on Android [#1321](https://github.com/c2corg/c2c_ui/issues/1321)
+- Bug: swiper buttons don't work on mobile [#1322](https://github.com/c2corg/c2c_ui/issues/1322)
+
+###  🏗 Chores
+
+- Bump snyk from 1.369.2 to 1.369.3 [#1324](https://github.com/c2corg/c2c_ui/pull/1324)
+- Bump ol from 6.4.2 to 6.4.3 [#1325](https://github.com/c2corg/c2c_ui/pull/1325)
+- Bump eslint from 7.5.0 to 7.6.0 [#1320](https://github.com/c2corg/c2c_ui/pull/1320)
+- Bump ol from 6.4.1 to 6.4.2 [#1319](https://github.com/c2corg/c2c_ui/pull/1319)
+
 ## [v7.4.2](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.2)
 
 ### ✨ New features and enhancements
