@@ -7,4 +7,4 @@ Please add any point or hack when intention is not purely clear for a newbie tha
 * `title` attribute does not work on fort-awesome SVG icons (but why??). Add them into a span.
 * [CSS tootlip does not works when element parent got a `overflow:hidden`](https://github.com/chinchang/hint.css/issues/152#issuecomment-248810536), so, until a good solution on this point, we'll use builtin title attribute
 * Bulma CSS is included into chunk app, instead of chunk vendors. it's because this CSS is compiled with our custom variables.
-* Lint (make your code bug-free) is run manually threw `npm run lint`, and checked in CI. Prettier (make your code pretty) is run automatically as a pre-commit hook.
+* Eslint (a static code analysis tool to help you make your code bug-free) is run manually with the `npm run lint` command, and checked in CI. Prettier (an opinionated code formating tool) is run automatically as a pre-commit hook. Most of the time, you'll also have configured your IDE to apply formatting on save.
