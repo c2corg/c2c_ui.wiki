@@ -1,6 +1,70 @@
 
 # Changelog
 
+## [v7.4.7](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.7)
+
+### ✨ New features and enhancements
+
+- Feature: Add support of TODO tags for routes [#1172](https://github.com/c2corg/c2c_ui/issues/1172)
+- Bug: Pagination buttons not obvious enough in list pages [#1449](https://github.com/c2corg/c2c_ui/issues/1449)
+- Feature: encourage filling history of a route for apropriate activity [#1505](https://github.com/c2corg/c2c_ui/issues/1505)
+- Add some JSON-LD [#1504](https://github.com/c2corg/c2c_ui/pull/1504)
+
+### 🐞 Fixed bugs
+
+- Impossible to search for outings when adding an xreport [#1501](https://github.com/c2corg/c2c_ui/issues/1501)
+- Bug: Broken help button in editing forms [#1548](https://github.com/c2corg/c2c_ui/issues/1548)
+
+###  🏗 Chores
+
+- Bump axios from 0.21.0 to 0.21.1 [#1562](https://github.com/c2corg/c2c_ui/pull/1562)
+- Bump eslint from 7.15.0 to 7.16.0 [#1561](https://github.com/c2corg/c2c_ui/pull/1561)
+- Bump swiper from 6.4.1 to 6.4.5 [#1560](https://github.com/c2corg/c2c_ui/pull/1560)
+- Bump @fortawesome/vue-fontawesome from 2.0.0 to 2.0.2 [#1558](https://github.com/c2corg/c2c_ui/pull/1558)
+- Bump webpack-bundle-analyzer from 4.2.0 to 4.3.0 [#1551](https://github.com/c2corg/c2c_ui/pull/1551)
+- Bump snyk from 1.437.1 to 1.437.2 [#1550](https://github.com/c2corg/c2c_ui/pull/1550)
+- Bump snyk from 1.437.0 to 1.437.1 [#1547](https://github.com/c2corg/c2c_ui/pull/1547)
+- Bump eslint-plugin-vue from 7.2.0 to 7.3.0 [#1546](https://github.com/c2corg/c2c_ui/pull/1546)
+- Bump snyk from 1.436.0 to 1.437.0 [#1545](https://github.com/c2corg/c2c_ui/pull/1545)
+- Bump eslint-plugin-prettier from 3.2.0 to 3.3.0 [#1544](https://github.com/c2corg/c2c_ui/pull/1544)
+- Bump husky from 4.3.5 to 4.3.6 [#1543](https://github.com/c2corg/c2c_ui/pull/1543)
+- Bump snyk from 1.434.4 to 1.436.0 [#1541](https://github.com/c2corg/c2c_ui/pull/1541)
+- Bump snyk from 1.434.3 to 1.434.4 [#1539](https://github.com/c2corg/c2c_ui/pull/1539)
+- Bump swiper from 6.4.0 to 6.4.1 [#1538](https://github.com/c2corg/c2c_ui/pull/1538)
+- Bump swiper from 6.3.5 to 6.4.0 [#1536](https://github.com/c2corg/c2c_ui/pull/1536)
+- Bump snyk from 1.434.2 to 1.434.3 [#1535](https://github.com/c2corg/c2c_ui/pull/1535)
+- Bump d3 from 6.3.0 to 6.3.1 [#1534](https://github.com/c2corg/c2c_ui/pull/1534)
+- Bump husky from 4.3.0 to 4.3.5 [#1531](https://github.com/c2corg/c2c_ui/pull/1531)
+- Bump @vue/eslint-config-standard from 5.1.2 to 6.0.0 [#1530](https://github.com/c2corg/c2c_ui/pull/1530)
+- Bump sass from 1.29.0 to 1.30.0 [#1526](https://github.com/c2corg/c2c_ui/pull/1526)
+- Bump snyk from 1.434.0 to 1.434.2 [#1525](https://github.com/c2corg/c2c_ui/pull/1525)
+- Bump eslint from 7.14.0 to 7.15.0 [#1524](https://github.com/c2corg/c2c_ui/pull/1524)
+- Bump core-js from 3.8.0 to 3.8.1 [#1523](https://github.com/c2corg/c2c_ui/pull/1523)
+- Bump d3 from 6.2.0 to 6.3.0 [#1522](https://github.com/c2corg/c2c_ui/pull/1522)
+- Bump snyk from 1.433.0 to 1.434.0 [#1520](https://github.com/c2corg/c2c_ui/pull/1520)
+- Bump eslint-plugin-vue from 7.1.0 to 7.2.0 [#1521](https://github.com/c2corg/c2c_ui/pull/1521)
+- Bump eslint-plugin-prettier from 3.1.4 to 3.2.0 [#1519](https://github.com/c2corg/c2c_ui/pull/1519)
+- Bump cross-env from 7.0.2 to 7.0.3 [#1518](https://github.com/c2corg/c2c_ui/pull/1518)
+- Bump snyk from 1.431.4 to 1.433.0 [#1517](https://github.com/c2corg/c2c_ui/pull/1517)
+- Bump webpack-bundle-analyzer from 4.1.0 to 4.2.0 [#1516](https://github.com/c2corg/c2c_ui/pull/1516)
+- Bump snyk from 1.431.2 to 1.431.4 [#1515](https://github.com/c2corg/c2c_ui/pull/1515)
+- Bump prettier from 2.2.0 to 2.2.1 [#1511](https://github.com/c2corg/c2c_ui/pull/1511)
+- Bump snyk from 1.431.1 to 1.431.2 [#1512](https://github.com/c2corg/c2c_ui/pull/1512)
+- Bump core-js from 3.7.0 to 3.8.0 [#1509](https://github.com/c2corg/c2c_ui/pull/1509)
+- Bump snyk from 1.430.2 to 1.431.1 [#1507](https://github.com/c2corg/c2c_ui/pull/1507)
+- Bump snyk from 1.430.0 to 1.430.2 [#1503](https://github.com/c2corg/c2c_ui/pull/1503)
+- Bump vue-slider-component from 3.2.10 to 3.2.11 [#1499](https://github.com/c2corg/c2c_ui/pull/1499)
+- Bump eslint from 7.13.0 to 7.14.0 [#1498](https://github.com/c2corg/c2c_ui/pull/1498)
+- Bump vue-property-decorator from 9.0.2 to 9.1.2 [#1497](https://github.com/c2corg/c2c_ui/pull/1497)
+- Bump snyk from 1.428.2 to 1.430.0 [#1496](https://github.com/c2corg/c2c_ui/pull/1496)
+- Bump file-saver from 2.0.2 to 2.0.5 [#1495](https://github.com/c2corg/c2c_ui/pull/1495)
+- Bump snyk from 1.428.0 to 1.428.2 [#1494](https://github.com/c2corg/c2c_ui/pull/1494)
+- Bump prettier from 2.1.2 to 2.2.0 [#1493](https://github.com/c2corg/c2c_ui/pull/1493)
+- Bump snyk from 1.427.2 to 1.428.0 [#1492](https://github.com/c2corg/c2c_ui/pull/1492)
+- Bump proj4 from 2.6.2 to 2.6.3 [#1491](https://github.com/c2corg/c2c_ui/pull/1491)
+- Bump snyk from 1.427.0 to 1.427.2 [#1490](https://github.com/c2corg/c2c_ui/pull/1490)
+- Bump snyk from 1.425.3 to 1.427.0 [#1481](https://github.com/c2corg/c2c_ui/pull/1481)
+
 ## [v7.4.6](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.6)
 
 ## [v7.4.5](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.5)
