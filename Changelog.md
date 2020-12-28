@@ -1,6 +1,14 @@
 
 # Changelog
 
+## [v7.4.8](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.8)
+
+###  🏗 Chores
+
+- Bump ol from 6.4.3 to 6.5.0 [#1566](https://github.com/c2corg/c2c_ui/pull/1566)
+- Bump eslint-plugin-vue from 7.3.0 to 7.4.0 [#1565](https://github.com/c2corg/c2c_ui/pull/1565)
+- Bump snyk from 1.437.2 to 1.437.3 [#1563](https://github.com/c2corg/c2c_ui/pull/1563)
+
 ## [v7.4.7](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.7)
 
 ### ✨ New features and enhancements
