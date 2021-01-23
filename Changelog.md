@@ -1,6 +1,12 @@
 
 # Changelog
 
+## [v7.4.10](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.10)
+
+### ✨ New features and enhancements
+
+- Feature: allow selection and CSV export in tables [#1609](https://github.com/c2corg/c2c_ui/issues/1609)
+
 ## [v7.4.9](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.9)
 
 ### 🐞 Fixed bugs
