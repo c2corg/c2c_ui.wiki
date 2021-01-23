@@ -1,6 +1,43 @@
 
 # Changelog
 
+## [v7.4.9](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.9)
+
+### 🐞 Fixed bugs
+
+- Bug: remove paragliding from activities in route creation/edit [#1557](https://github.com/c2corg/c2c_ui/issues/1557)
+- Bug: advertising no longer centered in the left menu [#1580](https://github.com/c2corg/c2c_ui/issues/1580)
+- Bug: image geolocation [#1612](https://github.com/c2corg/c2c_ui/issues/1612)
+
+###  🏗 Chores
+
+- Bump snyk from 1.438.0 to 1.439.0 [#1618](https://github.com/c2corg/c2c_ui/pull/1618)
+- Bump eslint-plugin-vue from 7.4.1 to 7.5.0 [#1617](https://github.com/c2corg/c2c_ui/pull/1617)
+- Bump swiper from 6.4.6 to 6.4.7 [#1616](https://github.com/c2corg/c2c_ui/pull/1616)
+- Bump webpack-bundle-analyzer from 4.3.0 to 4.4.0 [#1615](https://github.com/c2corg/c2c_ui/pull/1615)
+- Bump swiper from 6.4.5 to 6.4.6 [#1611](https://github.com/c2corg/c2c_ui/pull/1611)
+- Bump snyk from 1.437.4 to 1.438.0 [#1610](https://github.com/c2corg/c2c_ui/pull/1610)
+- Bump core-js from 3.8.2 to 3.8.3 [#1608](https://github.com/c2corg/c2c_ui/pull/1608)
+- Bump sass from 1.32.4 to 1.32.5 [#1607](https://github.com/c2corg/c2c_ui/pull/1607)
+- Bump eslint from 7.17.0 to 7.18.0 [#1604](https://github.com/c2corg/c2c_ui/pull/1604)
+- Bump proj4 from 2.6.3 to 2.7.0 [#1603](https://github.com/c2corg/c2c_ui/pull/1603)
+- Bump husky from 4.3.7 to 4.3.8 [#1602](https://github.com/c2corg/c2c_ui/pull/1602)
+- Bump sass from 1.32.2 to 1.32.4 [#1582](https://github.com/c2corg/c2c_ui/pull/1582)
+- Bump @fortawesome/fontawesome-svg-core from 1.2.32 to 1.2.34 [#1593](https://github.com/c2corg/c2c_ui/pull/1593)
+- Bump @fortawesome/free-regular-svg-icons from 5.15.1 to 5.15.2 [#1592](https://github.com/c2corg/c2c_ui/pull/1592)
+- Bump snyk from 1.437.3 to 1.437.4 [#1591](https://github.com/c2corg/c2c_ui/pull/1591)
+- Bump @fortawesome/free-brands-svg-icons from 5.15.1 to 5.15.2 [#1590](https://github.com/c2corg/c2c_ui/pull/1590)
+- Bump @fortawesome/fontawesome-free from 5.15.1 to 5.15.2 [#1589](https://github.com/c2corg/c2c_ui/pull/1589)
+- Bump @fortawesome/free-solid-svg-icons from 5.15.1 to 5.15.2 [#1588](https://github.com/c2corg/c2c_ui/pull/1588)
+- Bump sass-loader from 10.1.0 to 10.1.1 [#1581](https://github.com/c2corg/c2c_ui/pull/1581)
+- Bump husky from 4.3.6 to 4.3.7 [#1579](https://github.com/c2corg/c2c_ui/pull/1579)
+- Bump sass from 1.32.0 to 1.32.2 [#1578](https://github.com/c2corg/c2c_ui/pull/1578)
+- Bump eslint-plugin-prettier from 3.3.0 to 3.3.1 [#1571](https://github.com/c2corg/c2c_ui/pull/1571)
+- Bump eslint-plugin-vue from 7.4.0 to 7.4.1 [#1570](https://github.com/c2corg/c2c_ui/pull/1570)
+- Bump eslint from 7.16.0 to 7.17.0 [#1568](https://github.com/c2corg/c2c_ui/pull/1568)
+- Bump core-js from 3.8.1 to 3.8.2 [#1569](https://github.com/c2corg/c2c_ui/pull/1569)
+- Bump sass from 1.30.0 to 1.32.0 [#1567](https://github.com/c2corg/c2c_ui/pull/1567)
+
 ## [v7.4.8](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.8)
 
 ###  🏗 Chores
