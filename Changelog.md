@@ -1,11 +1,26 @@
 
 # Changelog
 
-## [v7.4.10](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.10)
+## [v7.4.11](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.11)
 
 ### ✨ New features and enhancements
 
 - Feature: allow selection and CSV export in tables [#1609](https://github.com/c2corg/c2c_ui/issues/1609)
+
+### 🐞 Fixed bugs
+
+- Various time fixes remaining from date-fns switch [#1628](https://github.com/c2corg/c2c_ui/pull/1628)
+
+###  🏗 Chores
+
+- Bump bulma from 0.9.1 to 0.9.2 [#1630](https://github.com/c2corg/c2c_ui/pull/1630)
+- Bump vue-router from 3.5.0 to 3.5.1 [#1629](https://github.com/c2corg/c2c_ui/pull/1629)
+- Bump vue-router from 3.4.9 to 3.5.0 [#1627](https://github.com/c2corg/c2c_ui/pull/1627)
+- Bump snyk from 1.439.0 to 1.439.1 [#1626](https://github.com/c2corg/c2c_ui/pull/1626)
+- Bump d3 from 6.3.1 to 6.5.0 [#1621](https://github.com/c2corg/c2c_ui/pull/1621)
+- Bump swiper from 6.4.7 to 6.4.8 [#1619](https://github.com/c2corg/c2c_ui/pull/1619)
+
+## [v7.4.10](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.10)
 
 ## [v7.4.9](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.9)
 
