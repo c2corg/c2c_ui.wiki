@@ -1,6 +1,54 @@
 
 # Changelog
 
+## [v7.4.13](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.13)
+
+### ✨ New features and enhancements
+
+- GDPR compliance  [#1138](https://github.com/c2corg/c2c_ui/issues/1138)
+- Add meteoblue link to waypoint [#1677](https://github.com/c2corg/c2c_ui/issues/1677)
+- Enhance Respecter c'est protéger info [#1678](https://github.com/c2corg/c2c_ui/issues/1678)
+- Add google maps directions link [#1683](https://github.com/c2corg/c2c_ui/issues/1683)
+- Feature: exchange Road Access and Public Transport Access [#1686](https://github.com/c2corg/c2c_ui/issues/1686)
+- Biodisport info: enhance months period display [#1643](https://github.com/c2corg/c2c_ui/pull/1643)
+
+### 🐞 Fixed bugs
+
+- Bug: when image is uploaded to document, it cannot be opened in carousel [#1613](https://github.com/c2corg/c2c_ui/issues/1613)
+- Number of results per page selector not working on mobile [#1637](https://github.com/c2corg/c2c_ui/issues/1637)
+- Bug: sensitive area information in route description is added on map move [#1679](https://github.com/c2corg/c2c_ui/issues/1679)
+
+###  🏗 Chores
+
+- Bump snyk from 1.459.0 to 1.460.0 [#1685](https://github.com/c2corg/c2c_ui/pull/1685)
+- Bump husky from 5.1.0 to 5.1.1 [#1675](https://github.com/c2corg/c2c_ui/pull/1675)
+- Bump snyk from 1.458.0 to 1.459.0 [#1676](https://github.com/c2corg/c2c_ui/pull/1676)
+- Bump snyk from 1.452.0 to 1.458.0 [#1674](https://github.com/c2corg/c2c_ui/pull/1674)
+- Bump husky from 5.0.9 to 5.1.0 [#1673](https://github.com/c2corg/c2c_ui/pull/1673)
+- Bump sass from 1.32.7 to 1.32.8 [#1671](https://github.com/c2corg/c2c_ui/pull/1671)
+- Bump core-js from 3.8.3 to 3.9.0 [#1670](https://github.com/c2corg/c2c_ui/pull/1670)
+- Bump swiper from 6.4.11 to 6.4.15 [#1669](https://github.com/c2corg/c2c_ui/pull/1669)
+- Bump eslint-plugin-vue from 7.5.0 to 7.6.0 [#1664](https://github.com/c2corg/c2c_ui/pull/1664)
+- Bump eslint from 7.19.0 to 7.20.0 [#1663](https://github.com/c2corg/c2c_ui/pull/1663)
+- Bump snyk from 1.450.0 to 1.452.0 [#1659](https://github.com/c2corg/c2c_ui/pull/1659)
+- Bump eslint-plugin-promise from 4.2.1 to 4.3.1 [#1658](https://github.com/c2corg/c2c_ui/pull/1658)
+- Bump snyk from 1.448.0 to 1.450.0 [#1657](https://github.com/c2corg/c2c_ui/pull/1657)
+- Bump snyk from 1.447.0 to 1.448.0 [#1656](https://github.com/c2corg/c2c_ui/pull/1656)
+- Bump sass from 1.32.6 to 1.32.7 [#1655](https://github.com/c2corg/c2c_ui/pull/1655)
+- Bump husky from 4.3.8 to 5.0.9 [#1653](https://github.com/c2corg/c2c_ui/pull/1653)
+- Bump snyk from 1.446.0 to 1.447.0 [#1652](https://github.com/c2corg/c2c_ui/pull/1652)
+- Bump snyk from 1.445.0 to 1.446.0 [#1649](https://github.com/c2corg/c2c_ui/pull/1649)
+- Bump swiper from 6.4.10 to 6.4.11 [#1648](https://github.com/c2corg/c2c_ui/pull/1648)
+- Bump date-fns from 2.16.1 to 2.17.0 [#1647](https://github.com/c2corg/c2c_ui/pull/1647)
+- Bump snyk from 1.440.5 to 1.445.0 [#1645](https://github.com/c2corg/c2c_ui/pull/1645)
+- Bump snyk from 1.440.4 to 1.440.5 [#1644](https://github.com/c2corg/c2c_ui/pull/1644)
+- Bump sass from 1.32.5 to 1.32.6 [#1641](https://github.com/c2corg/c2c_ui/pull/1641)
+- Bump snyk from 1.440.1 to 1.440.4 [#1640](https://github.com/c2corg/c2c_ui/pull/1640)
+- Bump swiper from 6.4.9 to 6.4.10 [#1636](https://github.com/c2corg/c2c_ui/pull/1636)
+- Bump eslint from 7.18.0 to 7.19.0 [#1635](https://github.com/c2corg/c2c_ui/pull/1635)
+- Bump swiper from 6.4.8 to 6.4.9 [#1634](https://github.com/c2corg/c2c_ui/pull/1634)
+- Bump snyk from 1.439.3 to 1.440.1 [#1633](https://github.com/c2corg/c2c_ui/pull/1633)
+
 ## [v7.4.12](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.12)
 
 ###  🏗 Chores
