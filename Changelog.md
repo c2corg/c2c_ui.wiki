@@ -1,6 +1,17 @@
 
 # Changelog
 
+## [v7.4.15](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.15)
+
+### ✨ New features and enhancements
+
+- Sophie Picture Contest Portal [#1759](https://github.com/c2corg/c2c_ui/issues/1759)
+
+### 🐞 Fixed bugs
+
+- Popup filter is too low [#418](https://github.com/c2corg/c2c_ui/issues/418)
+- Bug: Layout is brokken on master [#1757](https://github.com/c2corg/c2c_ui/issues/1757)
+
 ## [v7.4.14](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.14)
 
 ### ✨ New features and enhancements
