@@ -1,6 +1,64 @@
 
 # Changelog
 
+## [v7.4.14](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.14)
+
+### ✨ New features and enhancements
+
+- Show an error message when an editing conflict occurs [#1564](https://github.com/c2corg/c2c_ui/issues/1564)
+- Feature: "quality" attribute is misplaced in view pages [#1704](https://github.com/c2corg/c2c_ui/issues/1704)
+- Feature: Show "Modify" button even for not authenticated users [#1705](https://github.com/c2corg/c2c_ui/issues/1705)
+- Add activity for recent outings list in route view [#1716](https://github.com/c2corg/c2c_ui/issues/1716)
+- Support FIT format [#1724](https://github.com/c2corg/c2c_ui/issues/1724)
+- Feature: Use gpx/fit/kml timestamp to fill outing date if field is not already set [#1733](https://github.com/c2corg/c2c_ui/issues/1733)
+- Feature: Best period display on climbing site [#1749](https://github.com/c2corg/c2c_ui/issues/1749)
+- Yeti: new features [#1432](https://github.com/c2corg/c2c_ui/pull/1432)
+- Set outing date from gps file if relevant [#1741](https://github.com/c2corg/c2c_ui/pull/1741)
+- Do not restrict swisstopo layers anymore [#1740](https://github.com/c2corg/c2c_ui/pull/1740)
+
+### 🐞 Fixed bugs
+
+- Small UI glitches on list view [#1642](https://github.com/c2corg/c2c_ui/issues/1642)
+- Add user feedback when GPS data cannot be loaded [#1734](https://github.com/c2corg/c2c_ui/issues/1734)
+- Only display date in image info if it exists [#1714](https://github.com/c2corg/c2c_ui/pull/1714)
+- Do not print gdpr banner [#1703](https://github.com/c2corg/c2c_ui/pull/1703)
+
+###  🏗 Chores
+
+- Bump snyk from 1.503.0 to 1.505.0 [#1755](https://github.com/c2corg/c2c_ui/pull/1755)
+- Bump bulma-toast from 2.2.0 to 2.3.0 [#1754](https://github.com/c2corg/c2c_ui/pull/1754)
+- Bump eslint-plugin-vue from 7.7.0 to 7.8.0 [#1753](https://github.com/c2corg/c2c_ui/pull/1753)
+- Bump snyk from 1.500.0 to 1.503.0 [#1747](https://github.com/c2corg/c2c_ui/pull/1747)
+- Bump husky from 5.1.3 to 5.2.0 [#1746](https://github.com/c2corg/c2c_ui/pull/1746)
+- Bump snyk from 1.495.0 to 1.500.0 [#1744](https://github.com/c2corg/c2c_ui/pull/1744)
+- Bump snyk from 1.491.0 to 1.495.0 [#1736](https://github.com/c2corg/c2c_ui/pull/1736)
+- Bump @fortawesome/free-regular-svg-icons from 5.15.2 to 5.15.3 [#1731](https://github.com/c2corg/c2c_ui/pull/1731)
+- Bump @fortawesome/free-brands-svg-icons from 5.15.2 to 5.15.3 [#1730](https://github.com/c2corg/c2c_ui/pull/1730)
+- Bump snyk from 1.489.0 to 1.491.0 [#1729](https://github.com/c2corg/c2c_ui/pull/1729)
+- Bump @fortawesome/fontawesome-svg-core from 1.2.34 to 1.2.35 [#1728](https://github.com/c2corg/c2c_ui/pull/1728)
+- Bump @fortawesome/free-solid-svg-icons from 5.15.2 to 5.15.3 [#1727](https://github.com/c2corg/c2c_ui/pull/1727)
+- Bump @fortawesome/fontawesome-free from 5.15.2 to 5.15.3 [#1726](https://github.com/c2corg/c2c_ui/pull/1726)
+- Bump eslint from 7.21.0 to 7.22.0 [#1723](https://github.com/c2corg/c2c_ui/pull/1723)
+- Bump snyk from 1.486.0 to 1.489.0 [#1725](https://github.com/c2corg/c2c_ui/pull/1725)
+- Bump snyk from 1.483.0 to 1.486.0 [#1722](https://github.com/c2corg/c2c_ui/pull/1722)
+- Bump d3 from 6.5.0 to 6.6.0 [#1720](https://github.com/c2corg/c2c_ui/pull/1720)
+- Bump snyk from 1.478.0 to 1.483.0 [#1719](https://github.com/c2corg/c2c_ui/pull/1719)
+- Bump snyk from 1.476.0 to 1.478.0 [#1717](https://github.com/c2corg/c2c_ui/pull/1717)
+- Bump snyk from 1.474.0 to 1.476.0 [#1709](https://github.com/c2corg/c2c_ui/pull/1709)
+- Bump swiper from 6.4.15 to 6.5.0 [#1707](https://github.com/c2corg/c2c_ui/pull/1707)
+- Bump snyk from 1.467.0 to 1.474.0 [#1706](https://github.com/c2corg/c2c_ui/pull/1706)
+- Bump date-fns from 2.18.0 to 2.19.0 [#1702](https://github.com/c2corg/c2c_ui/pull/1702)
+- Bump proj4 from 2.7.0 to 2.7.2 [#1700](https://github.com/c2corg/c2c_ui/pull/1700)
+- Bump eslint-plugin-vue from 7.6.0 to 7.7.0 [#1698](https://github.com/c2corg/c2c_ui/pull/1698)
+- Bump snyk from 1.464.0 to 1.467.0 [#1697](https://github.com/c2corg/c2c_ui/pull/1697)
+- Bump date-fns from 2.17.0 to 2.18.0 [#1696](https://github.com/c2corg/c2c_ui/pull/1696)
+- Bump husky from 5.1.2 to 5.1.3 [#1695](https://github.com/c2corg/c2c_ui/pull/1695)
+- Bump snyk from 1.462.0 to 1.464.0 [#1694](https://github.com/c2corg/c2c_ui/pull/1694)
+- Bump husky from 5.1.1 to 5.1.2 [#1692](https://github.com/c2corg/c2c_ui/pull/1692)
+- Bump eslint from 7.20.0 to 7.21.0 [#1691](https://github.com/c2corg/c2c_ui/pull/1691)
+- Bump snyk from 1.460.0 to 1.462.0 [#1690](https://github.com/c2corg/c2c_ui/pull/1690)
+- Bump core-js from 3.9.0 to 3.9.1 [#1689](https://github.com/c2corg/c2c_ui/pull/1689)
+
 ## [v7.4.13](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.13)
 
 ### ✨ New features and enhancements
