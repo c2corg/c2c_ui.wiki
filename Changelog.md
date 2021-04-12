@@ -1,6 +1,49 @@
 
 # Changelog
 
+## [v7.4.16](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.16)
+
+### ✨ New features and enhancements
+
+- User statistics [#390](https://github.com/c2corg/c2c_ui/issues/390)
+- Swiper: hide buttons in some cases [#453](https://github.com/c2corg/c2c_ui/issues/453)
+- Feature: allow to rotate an image [#1226](https://github.com/c2corg/c2c_ui/issues/1226)
+- Feature: move down the toolbox on mobile [#1756](https://github.com/c2corg/c2c_ui/issues/1756)
+- Use web-share API to share content when addThis is disabled [#1780](https://github.com/c2corg/c2c_ui/issues/1780)
+- Feature: Sort ratings on waypoints page [#1783](https://github.com/c2corg/c2c_ui/issues/1783)
+- Do not load forum data on mobile [#1803](https://github.com/c2corg/c2c_ui/issues/1803)
+- Enhance screen plugin performance [#1804](https://github.com/c2corg/c2c_ui/issues/1804)
+
+### 🐞 Fixed bugs
+
+- Bug: Associations tab on images/waypoint edition [#1750](https://github.com/c2corg/c2c_ui/issues/1750)
+
+###  🏗 Chores
+
+- Bump crazy-max/ghaction-docker-meta from v2.2.0 to v2.3.0 [#1802](https://github.com/c2corg/c2c_ui/pull/1802)
+- Bump eslint from 7.23.0 to 7.24.0 [#1801](https://github.com/c2corg/c2c_ui/pull/1801)
+- Bump snyk from 1.529.0 to 1.530.0 [#1800](https://github.com/c2corg/c2c_ui/pull/1800)
+- Bump date-fns from 2.20.0 to 2.20.1 [#1799](https://github.com/c2corg/c2c_ui/pull/1799)
+- Bump swiper from 6.5.5 to 6.5.6 [#1798](https://github.com/c2corg/c2c_ui/pull/1798)
+- Bump snyk from 1.528.0 to 1.529.0 [#1796](https://github.com/c2corg/c2c_ui/pull/1796)
+- Bump swiper from 6.5.0 to 6.5.5 [#1795](https://github.com/c2corg/c2c_ui/pull/1795)
+- Bump date-fns from 2.19.0 to 2.20.0 [#1794](https://github.com/c2corg/c2c_ui/pull/1794)
+- Bump core-js from 3.10.0 to 3.10.1 [#1793](https://github.com/c2corg/c2c_ui/pull/1793)
+- Bump snyk from 1.526.0 to 1.528.0 [#1792](https://github.com/c2corg/c2c_ui/pull/1792)
+- Bump crazy-max/ghaction-docker-meta from v1 to v2.2.0 [#1788](https://github.com/c2corg/c2c_ui/pull/1788)
+- Bump snyk from 1.522.0 to 1.526.0 [#1790](https://github.com/c2corg/c2c_ui/pull/1790)
+- Bump snyk from 1.520.0 to 1.522.0 [#1787](https://github.com/c2corg/c2c_ui/pull/1787)
+- Bump snyk from 1.518.0 to 1.520.0 [#1782](https://github.com/c2corg/c2c_ui/pull/1782)
+- Bump core-js from 3.9.1 to 3.10.0 [#1781](https://github.com/c2corg/c2c_ui/pull/1781)
+- Bump snyk from 1.514.0 to 1.518.0 [#1778](https://github.com/c2corg/c2c_ui/pull/1778)
+- Bump husky from 5.2.0 to 6.0.0 [#1775](https://github.com/c2corg/c2c_ui/pull/1775)
+- Bump d3 from 6.6.1 to 6.6.2 [#1774](https://github.com/c2corg/c2c_ui/pull/1774)
+- Bump snyk from 1.511.0 to 1.514.0 [#1773](https://github.com/c2corg/c2c_ui/pull/1773)
+- Bump eslint from 7.22.0 to 7.23.0 [#1772](https://github.com/c2corg/c2c_ui/pull/1772)
+- Bump snyk from 1.509.0 to 1.511.0 [#1771](https://github.com/c2corg/c2c_ui/pull/1771)
+- Bump d3 from 6.6.0 to 6.6.1 [#1765](https://github.com/c2corg/c2c_ui/pull/1765)
+- Bump snyk from 1.505.0 to 1.509.0 [#1764](https://github.com/c2corg/c2c_ui/pull/1764)
+
 ## [v7.4.15](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.15)
 
 ### ✨ New features and enhancements
