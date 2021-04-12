@@ -1,6 +1,8 @@
 
 # Changelog
 
+## [v7.4.17](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.17)
+
 ## [v7.4.16](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.16)
 
 ### ✨ New features and enhancements
