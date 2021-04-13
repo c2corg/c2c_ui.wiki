@@ -1,6 +1,14 @@
 
 # Changelog
 
+## [v7.4.18](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.18)
+
+###  🏗 Chores
+
+- Bump snyk from 1.530.0 to 1.532.0 [#1810](https://github.com/c2corg/c2c_ui/pull/1810)
+- Bump date-fns from 2.20.1 to 2.20.2 [#1809](https://github.com/c2corg/c2c_ui/pull/1809)
+- Bump eslint-plugin-vue from 7.8.0 to 7.9.0 [#1808](https://github.com/c2corg/c2c_ui/pull/1808)
+
 ## [v7.4.17](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.17)
 
 ## [v7.4.16](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.16)
