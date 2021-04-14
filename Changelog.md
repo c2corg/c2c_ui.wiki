@@ -1,6 +1,14 @@
 
 # Changelog
 
+## [v7.4.19](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.19)
+
+###  🏗 Chores
+
+- Bump webpack-bundle-analyzer from 4.4.0 to 4.4.1 [#1814](https://github.com/c2corg/c2c_ui/pull/1814)
+- Bump date-fns from 2.20.2 to 2.20.3 [#1813](https://github.com/c2corg/c2c_ui/pull/1813)
+- Bump snyk from 1.532.0 to 1.538.0 [#1812](https://github.com/c2corg/c2c_ui/pull/1812)
+
 ## [v7.4.18](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.18)
 
 ###  🏗 Chores
