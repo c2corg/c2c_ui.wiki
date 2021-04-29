@@ -1,6 +1,53 @@
 
 # Changelog
 
+## [v7.4.20](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.20)
+
+### ✨ New features and enhancements
+
+- Optimize maps [#1820](https://github.com/c2corg/c2c_ui/issues/1820)
+- Async bundles [#1821](https://github.com/c2corg/c2c_ui/issues/1821)
+- Add Swisstopo imagery layer [#1840](https://github.com/c2corg/c2c_ui/issues/1840)
+- Enhance swiper bundle size [#1857](https://github.com/c2corg/c2c_ui/issues/1857)
+
+### 🐞 Fixed bugs
+
+- Bug: Impossible to edit area with disconnected boundary via the UI [#1555](https://github.com/c2corg/c2c_ui/issues/1555)
+- Bug: cannot rotate images other than JPEG with EXIF data [#1819](https://github.com/c2corg/c2c_ui/issues/1819)
+- Transifex: use API v3 instead of v2 before April 2022 [#1825](https://github.com/c2corg/c2c_ui/issues/1825)
+- Bug: Next/previous buttons in the photo gallery disappear after 4s even when using them [#1844](https://github.com/c2corg/c2c_ui/issues/1844)
+- Bug: history banner overlaps image [#1846](https://github.com/c2corg/c2c_ui/issues/1846)
+
+###  🏗 Chores
+
+- Bump snyk from 1.570.0 to 1.571.0 [#1864](https://github.com/c2corg/c2c_ui/pull/1864)
+- Bump sass from 1.32.11 to 1.32.12 [#1863](https://github.com/c2corg/c2c_ui/pull/1863)
+- Bump core-js from 3.11.0 to 3.11.1 [#1862](https://github.com/c2corg/c2c_ui/pull/1862)
+- Bump snyk from 1.566.0 to 1.570.0 [#1859](https://github.com/c2corg/c2c_ui/pull/1859)
+- Bump snyk from 1.564.0 to 1.566.0 [#1854](https://github.com/c2corg/c2c_ui/pull/1854)
+- Bump eslint from 7.24.0 to 7.25.0 [#1851](https://github.com/c2corg/c2c_ui/pull/1851)
+- Bump snyk from 1.563.0 to 1.564.0 [#1850](https://github.com/c2corg/c2c_ui/pull/1850)
+- Bump swiper from 6.5.7 to 6.5.8 [#1849](https://github.com/c2corg/c2c_ui/pull/1849)
+- Bump core-js from 3.10.2 to 3.11.0 [#1845](https://github.com/c2corg/c2c_ui/pull/1845)
+- Bump snyk from 1.559.0 to 1.563.0 [#1843](https://github.com/c2corg/c2c_ui/pull/1843)
+- Bump snyk from 1.551.0 to 1.559.0 [#1839](https://github.com/c2corg/c2c_ui/pull/1839)
+- Bump core-js from 3.10.1 to 3.10.2 [#1838](https://github.com/c2corg/c2c_ui/pull/1838)
+- Bump sass from 1.32.10 to 1.32.11 [#1837](https://github.com/c2corg/c2c_ui/pull/1837)
+- Bump actions/cache from v2.1.4 to v2.1.5 [#1834](https://github.com/c2corg/c2c_ui/pull/1834)
+- Bump swiper from 6.5.6 to 6.5.7 [#1833](https://github.com/c2corg/c2c_ui/pull/1833)
+- Bump snyk from 1.543.0 to 1.551.0 [#1832](https://github.com/c2corg/c2c_ui/pull/1832)
+- Bump sass from 1.32.8 to 1.32.10 [#1831](https://github.com/c2corg/c2c_ui/pull/1831)
+- Bump date-fns from 2.21.0 to 2.21.1 [#1828](https://github.com/c2corg/c2c_ui/pull/1828)
+- Bump snyk from 1.541.0 to 1.543.0 [#1827](https://github.com/c2corg/c2c_ui/pull/1827)
+- Bump d3 from 6.6.2 to 6.7.0 [#1826](https://github.com/c2corg/c2c_ui/pull/1826)
+- Bump eslint-plugin-prettier from 3.3.1 to 3.4.0 [#1818](https://github.com/c2corg/c2c_ui/pull/1818)
+- Bump date-fns from 2.20.3 to 2.21.0 [#1817](https://github.com/c2corg/c2c_ui/pull/1817)
+- Bump snyk from 1.538.0 to 1.541.0 [#1816](https://github.com/c2corg/c2c_ui/pull/1816)
+
+### Other
+
+- update-c2c-common.py should refer to v6_api repo [#1852](https://github.com/c2corg/c2c_ui/issues/1852)
+
 ## [v7.4.19](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.19)
 
 ###  🏗 Chores
