@@ -1,6 +1,18 @@
 
 # Changelog
 
+## [v7.4.21](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.21)
+
+### ✨ New features and enhancements
+
+- Feature: emphasise outing done in soft mobility [#847](https://github.com/c2corg/c2c_ui/issues/847)
+- Filter out crags from routes list for non climbing sites waypoints [#1866](https://github.com/c2corg/c2c_ui/issues/1866)
+- Rework "more" links for outings and routes [#1830](https://github.com/c2corg/c2c_ui/pull/1830)
+
+### 🐞 Fixed bugs
+
+- Bug: error uploading images [#1868](https://github.com/c2corg/c2c_ui/issues/1868)
+
 ## [v7.4.20](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.20)
 
 ### ✨ New features and enhancements
