@@ -1,6 +1,20 @@
 
 # Changelog
 
+## [v7.4.22](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.22)
+
+### ✨ New features and enhancements
+
+- Feature: on crag route, show the good gear article [#1870](https://github.com/c2corg/c2c_ui/issues/1870)
+
+### 🐞 Fixed bugs
+
+- Bug: filter button is not shown on routes list for waypoint [#1869](https://github.com/c2corg/c2c_ui/issues/1869)
+
+###  🏗 Chores
+
+- Bump snyk from 1.571.0 to 1.573.0 [#1873](https://github.com/c2corg/c2c_ui/pull/1873)
+
 ## [v7.4.21](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.21)
 
 ### ✨ New features and enhancements
@@ -12,6 +26,10 @@
 ### 🐞 Fixed bugs
 
 - Bug: error uploading images [#1868](https://github.com/c2corg/c2c_ui/issues/1868)
+
+### Other
+
+- Sort associated route on waypoints, books... [#754](https://github.com/c2corg/c2c_ui/issues/754)
 
 ## [v7.4.20](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.20)
 
