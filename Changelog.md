@@ -1,6 +1,20 @@
 
 # Changelog
 
+## [v7.4.23](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.23)
+
+### 🐞 Fixed bugs
+
+- Bug: side menu cannot get height from screen plugin [#1886](https://github.com/c2corg/c2c_ui/issues/1886)
+
+###  🏗 Chores
+
+- Bump core-js from 3.11.1 to 3.11.2 [#1882](https://github.com/c2corg/c2c_ui/pull/1882)
+- Bump snyk from 1.575.0 to 1.576.0 [#1881](https://github.com/c2corg/c2c_ui/pull/1881)
+- Bump crazy-max/ghaction-docker-meta from v2.3.0 to v2.4.0 [#1880](https://github.com/c2corg/c2c_ui/pull/1880)
+- Bump swiper from 6.5.8 to 6.5.9 [#1879](https://github.com/c2corg/c2c_ui/pull/1879)
+- Bump snyk from 1.573.0 to 1.575.0 [#1878](https://github.com/c2corg/c2c_ui/pull/1878)
+
 ## [v7.4.22](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.22)
 
 ### ✨ New features and enhancements
