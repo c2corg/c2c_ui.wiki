@@ -1,11 +1,18 @@
 
 # Changelog
 
+## [v7.4.25](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.25)
+
+### 🐞 Fixed bugs
+
+- Bug: typo in nginx FloC add_header directive [#1915](https://github.com/c2corg/c2c_ui/issues/1915)
+
 ## [v7.4.24](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.24)
 
 ### ✨ New features and enhancements
 
 - Feature: Block Federated Learning of Cohorts [#1883](https://github.com/c2corg/c2c_ui/issues/1883)
+- Feature: Do not use lodash debounce package [#1894](https://github.com/c2corg/c2c_ui/issues/1894)
 
 ### 🐞 Fixed bugs
 
@@ -29,10 +36,6 @@
 - Bump date-fns from 2.21.1 to 2.21.2 [#1890](https://github.com/c2corg/c2c_ui/pull/1890)
 - Bump snyk from 1.582.0 to 1.583.0 [#1889](https://github.com/c2corg/c2c_ui/pull/1889)
 - Bump snyk from 1.576.0 to 1.582.0 [#1888](https://github.com/c2corg/c2c_ui/pull/1888)
-
-### Other
-
-- Feature: Do not use lodash debounce package [#1894](https://github.com/c2corg/c2c_ui/issues/1894)
 
 ## [v7.4.23](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.23)
 
