@@ -1,6 +1,39 @@
 
 # Changelog
 
+## [v7.4.24](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.24)
+
+### ✨ New features and enhancements
+
+- Feature: Block Federated Learning of Cohorts [#1883](https://github.com/c2corg/c2c_ui/issues/1883)
+
+### 🐞 Fixed bugs
+
+- Bug: title max length for images upload should be enforced [#1908](https://github.com/c2corg/c2c_ui/issues/1908)
+- Bug: translation keys using ticks (`) instead of quotes are not extracted [#1911](https://github.com/c2corg/c2c_ui/issues/1911)
+
+###  🏗 Chores
+
+- Bump snyk from 1.590.0 to 1.592.0 [#1914](https://github.com/c2corg/c2c_ui/pull/1914)
+- Bump swiper from 6.5.9 to 6.6.1 [#1913](https://github.com/c2corg/c2c_ui/pull/1913)
+- Bump snyk from 1.587.0 to 1.590.0 [#1910](https://github.com/c2corg/c2c_ui/pull/1910)
+- Bump prettier from 2.2.1 to 2.3.0 [#1897](https://github.com/c2corg/c2c_ui/pull/1897)
+- Bump crazy-max/ghaction-docker-meta from v2.4.0 to v2.5.0 [#1905](https://github.com/c2corg/c2c_ui/pull/1905)
+- Bump core-js from 3.12.0 to 3.12.1 [#1902](https://github.com/c2corg/c2c_ui/pull/1902)
+- Bump snyk from 1.584.0 to 1.587.0 [#1901](https://github.com/c2corg/c2c_ui/pull/1901)
+- Bump date-fns from 2.21.2 to 2.21.3 [#1899](https://github.com/c2corg/c2c_ui/pull/1899)
+- Bump eslint from 7.25.0 to 7.26.0 [#1896](https://github.com/c2corg/c2c_ui/pull/1896)
+- Bump snyk from 1.583.0 to 1.584.0 [#1892](https://github.com/c2corg/c2c_ui/pull/1892)
+- Bump core-js from 3.11.3 to 3.12.0 [#1893](https://github.com/c2corg/c2c_ui/pull/1893)
+- Bump core-js from 3.11.2 to 3.11.3 [#1891](https://github.com/c2corg/c2c_ui/pull/1891)
+- Bump date-fns from 2.21.1 to 2.21.2 [#1890](https://github.com/c2corg/c2c_ui/pull/1890)
+- Bump snyk from 1.582.0 to 1.583.0 [#1889](https://github.com/c2corg/c2c_ui/pull/1889)
+- Bump snyk from 1.576.0 to 1.582.0 [#1888](https://github.com/c2corg/c2c_ui/pull/1888)
+
+### Other
+
+- Feature: Do not use lodash debounce package [#1894](https://github.com/c2corg/c2c_ui/issues/1894)
+
 ## [v7.4.23](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.23)
 
 ### 🐞 Fixed bugs
