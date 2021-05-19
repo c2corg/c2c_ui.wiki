@@ -1,6 +1,28 @@
 
 # Changelog
 
+## [v7.4.26](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.26)
+
+### ✨ New features and enhancements
+
+- Feature: Add "soft mobility" icone in outing tables and in outing lists on route page [#1876](https://github.com/c2corg/c2c_ui/issues/1876)
+- Optimise space used for personalized feed configuration [#1925](https://github.com/c2corg/c2c_ui/issues/1925)
+
+### 🐞 Fixed bugs
+
+- Bug: impossible to upload a new image version [#1928](https://github.com/c2corg/c2c_ui/issues/1928)
+- Bug: image uploader dialog doesn't hide after upload [#1930](https://github.com/c2corg/c2c_ui/issues/1930)
+
+###  🏗 Chores
+
+- Bump snyk from 1.596.0 to 1.602.0 [#1926](https://github.com/c2corg/c2c_ui/pull/1926)
+- Bump webpack-bundle-analyzer from 4.4.1 to 4.4.2 [#1923](https://github.com/c2corg/c2c_ui/pull/1923)
+- Bump snyk from 1.595.0 to 1.596.0 [#1924](https://github.com/c2corg/c2c_ui/pull/1924)
+- Bump eslint-plugin-import from 2.22.1 to 2.23.2 [#1920](https://github.com/c2corg/c2c_ui/pull/1920)
+- Bump crazy-max/ghaction-docker-meta from 2.5.0 to 3.1.0 [#1921](https://github.com/c2corg/c2c_ui/pull/1921)
+- Bump sass from 1.32.12 to 1.32.13 [#1917](https://github.com/c2corg/c2c_ui/pull/1917)
+- Bump snyk from 1.592.0 to 1.595.0 [#1919](https://github.com/c2corg/c2c_ui/pull/1919)
+
 ## [v7.4.25](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.25)
 
 ### 🐞 Fixed bugs
