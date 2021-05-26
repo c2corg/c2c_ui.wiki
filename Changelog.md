@@ -1,6 +1,32 @@
 
 # Changelog
 
+## [v7.4.27](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.27)
+
+### ✨ New features and enhancements
+
+- Add a message after account creation  [#1940](https://github.com/c2corg/c2c_ui/issues/1940)
+
+### 🐞 Fixed bugs
+
+- Bug: missing error message translation on account creation [#1956](https://github.com/c2corg/c2c_ui/issues/1956)
+
+###  🏗 Chores
+
+- Bump ag-grid-community from 25.2.0 to 25.2.1 [#1954](https://github.com/c2corg/c2c_ui/pull/1954)
+- Bump snyk from 1.606.0 to 1.608.0 [#1953](https://github.com/c2corg/c2c_ui/pull/1953)
+- Bump core-js from 3.12.1 to 3.13.0 [#1952](https://github.com/c2corg/c2c_ui/pull/1952)
+- Bump docker/metadata-action from 3.1.0 to 3.2.0 [#1948](https://github.com/c2corg/c2c_ui/pull/1948)
+- Bump bulma-toast from 2.3.0 to 2.3.1 [#1947](https://github.com/c2corg/c2c_ui/pull/1947)
+- Bump eslint from 7.26.0 to 7.27.0 [#1946](https://github.com/c2corg/c2c_ui/pull/1946)
+- Bump snyk from 1.605.0 to 1.606.0 [#1945](https://github.com/c2corg/c2c_ui/pull/1945)
+- Bump eslint-plugin-import from 2.23.2 to 2.23.3 [#1944](https://github.com/c2corg/c2c_ui/pull/1944)
+- Bump sass from 1.33.0 to 1.34.0 [#1943](https://github.com/c2corg/c2c_ui/pull/1943)
+- Bump sass from 1.32.13 to 1.33.0 [#1939](https://github.com/c2corg/c2c_ui/pull/1939)
+- Bump snyk from 1.604.0 to 1.605.0 [#1938](https://github.com/c2corg/c2c_ui/pull/1938)
+- Bump snyk from 1.602.0 to 1.604.0 [#1933](https://github.com/c2corg/c2c_ui/pull/1933)
+- Bump swiper from 6.6.1 to 6.6.2 [#1934](https://github.com/c2corg/c2c_ui/pull/1934)
+
 ## [v7.4.26](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.26)
 
 ### ✨ New features and enhancements
