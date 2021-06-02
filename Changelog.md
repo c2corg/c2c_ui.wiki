@@ -1,7 +1,7 @@
 
 # Changelog
 
-## [v7.4.27](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.27)
+## [v7.4.28](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.28)
 
 ### ✨ New features and enhancements
 
@@ -10,6 +10,25 @@
 ### 🐞 Fixed bugs
 
 - Bug: missing error message translation on account creation [#1956](https://github.com/c2corg/c2c_ui/issues/1956)
+- Replace Twitter by Instagram in the bottom left corner [#1969](https://github.com/c2corg/c2c_ui/issues/1969)
+- Bug: Virtual waypoints shouldn't be on the minimap [#1970](https://github.com/c2corg/c2c_ui/issues/1970)
+
+###  🏗 Chores
+
+- Bump vue and vue-template-compiler [#1978](https://github.com/c2corg/c2c_ui/pull/1978)
+- Bump snyk from 1.618.0 to 1.620.0 [#1977](https://github.com/c2corg/c2c_ui/pull/1977)
+- Bump swiper from 6.6.2 to 6.7.0 [#1972](https://github.com/c2corg/c2c_ui/pull/1972)
+- Bump actions/cache from 2.1.5 to 2.1.6 [#1968](https://github.com/c2corg/c2c_ui/pull/1968)
+- Bump docker/metadata-action from 3.2.0 to 3.3.0 [#1967](https://github.com/c2corg/c2c_ui/pull/1967)
+- Bump date-fns from 2.21.3 to 2.22.1 [#1965](https://github.com/c2corg/c2c_ui/pull/1965)
+- Bump core-js from 3.13.0 to 3.13.1 [#1966](https://github.com/c2corg/c2c_ui/pull/1966)
+- Bump snyk from 1.616.0 to 1.618.0 [#1964](https://github.com/c2corg/c2c_ui/pull/1964)
+- Bump eslint-plugin-vue from 7.9.0 to 7.10.0 [#1963](https://github.com/c2corg/c2c_ui/pull/1963)
+- Bump eslint-plugin-import from 2.23.3 to 2.23.4 [#1962](https://github.com/c2corg/c2c_ui/pull/1962)
+- Bump snyk from 1.613.0 to 1.616.0 [#1961](https://github.com/c2corg/c2c_ui/pull/1961)
+- Bump snyk from 1.608.0 to 1.613.0 [#1960](https://github.com/c2corg/c2c_ui/pull/1960)
+
+## [v7.4.27](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.27)
 
 ###  🏗 Chores
 
