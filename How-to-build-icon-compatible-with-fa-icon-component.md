@@ -1,22 +1,22 @@
-If font-awesome does not provide your desired icon, you can build it! Let's add a paragliding icon.
+If font-awesome does not provide your desired icon, you can build it! Let's add a `paragliding` icon.
 
 ## Build a SVG icon
 
-[Inkscape](https://inkscape.org/fr/) is a free and open source SVG editor, if you're looking for a good tool for creating/editing SVG.
+If you're looking for a good tool for creating/editing SVG, [Inkscape](https://inkscape.org/fr/) is a free and open source SVG editor.
 
 First of all, build you SVG icon: 
 
 * It must contains only one path
-* be contained in a 14x14 viewbox, and must fill as possible the available space.
-* Fill color does not matter. 
+* be contained in a 14x14 viewbox, and must fill as possible the available space. As it'll be displayed in a 14x14 pixels area, you can work on having a pixel-perfect icon.
+* Fill color does not matter.
 
-As SVG editors saves files with a lot of useless precision, use a SVG size reduction tool, for instance: https://jakearchibald.github.io/svgomg/
+SVG editors saves files with a lot of useless precision, use a SVG size reduction tool, for instance: https://jakearchibald.github.io/svgomg/
 
-Then, save your icon in the good folder in `src/assets/font-awesome-custom/svg`. We will save it as `miscs/paragliding.svg`. 
+Then, save your icon in the good folder inside `src/assets/font-awesome-custom/svg`. For our `paragliding` icon, we'll save it as `miscs/paragliding.svg`.
 
 ## Build JS version
 
-Just run this : 
+Just run this command: 
 
 ```bash
 npm run generate-icons
