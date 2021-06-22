@@ -1,11 +1,57 @@
 
 # Changelog
 
-## [v7.4.28](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.28)
+## [v7.5.0](https://github.com/c2corg/c2c_ui/releases/tag/v7.5.0)
 
 ### ✨ New features and enhancements
 
-- Add a message after account creation  [#1940](https://github.com/c2corg/c2c_ui/issues/1940)
+- Feature: Improve route search on outing creation [#819](https://github.com/c2corg/c2c_ui/issues/819)
+- Incorrect georef of outings [#957](https://github.com/c2corg/c2c_ui/issues/957)
+- Feature: Use the map to filter route propositions on outing's form [#1980](https://github.com/c2corg/c2c_ui/issues/1980)
+- Feature: "Add outing" bouton on waypoints [#1981](https://github.com/c2corg/c2c_ui/issues/1981)
+- Feature: Disclaimer for empty and draft documents [#1984](https://github.com/c2corg/c2c_ui/issues/1984)
+- Update fundraiser logo [#2003](https://github.com/c2corg/c2c_ui/issues/2003)
+
+### 🐞 Fixed bugs
+
+- Bug: When some numeric fields are equals to zero, they are not displayed [#2031](https://github.com/c2corg/c2c_ui/issues/2031)
+- Bug: bad parsing of EXIF metadata [#2034](https://github.com/c2corg/c2c_ui/issues/2034)
+
+###  🏗 Chores
+
+- Bump core-js from 3.14.0 to 3.15.0 [#2033](https://github.com/c2corg/c2c_ui/pull/2033)
+- Bump vue-router from 3.5.1 to 3.5.2 [#2032](https://github.com/c2corg/c2c_ui/pull/2032)
+- Bump eslint from 7.28.0 to 7.29.0 [#2026](https://github.com/c2corg/c2c_ui/pull/2026)
+- Bump bulma from 0.9.2 to 0.9.3 [#2025](https://github.com/c2corg/c2c_ui/pull/2025)
+- Bump snyk from 1.634.0 to 1.639.0 [#2024](https://github.com/c2corg/c2c_ui/pull/2024)
+- Bump pretty-quick from 3.1.0 to 3.1.1 [#2023](https://github.com/c2corg/c2c_ui/pull/2023)
+- Bump snyk from 1.631.0 to 1.634.0 [#2021](https://github.com/c2corg/c2c_ui/pull/2021)
+- Bump snyk from 1.630.0 to 1.631.0 [#2019](https://github.com/c2corg/c2c_ui/pull/2019)
+- Bump sass from 1.35.0 to 1.35.1 [#2018](https://github.com/c2corg/c2c_ui/pull/2018)
+- Bump postcss from 7.0.35 to 7.0.36 [#2016](https://github.com/c2corg/c2c_ui/pull/2016)
+- Bump sass from 1.34.1 to 1.35.0 [#2015](https://github.com/c2corg/c2c_ui/pull/2015)
+- Bump eslint-plugin-vue from 7.10.0 to 7.11.1 [#2011](https://github.com/c2corg/c2c_ui/pull/2011)
+- Bump vue-slider-component from 3.2.12 to 3.2.13 [#2010](https://github.com/c2corg/c2c_ui/pull/2010)
+- Bump d3 from 6.7.0 to 7.0.0 [#2009](https://github.com/c2corg/c2c_ui/pull/2009)
+- Bump snyk from 1.624.0 to 1.630.0 [#2008](https://github.com/c2corg/c2c_ui/pull/2008)
+- Bump vue-slider-component from 3.2.11 to 3.2.12 [#2005](https://github.com/c2corg/c2c_ui/pull/2005)
+- Bump snyk from 1.623.0 to 1.624.0 [#2004](https://github.com/c2corg/c2c_ui/pull/2004)
+- Bump snyk from 1.622.0 to 1.623.0 [#2001](https://github.com/c2corg/c2c_ui/pull/2001)
+- Bump vue and vue-template-compiler [#1998](https://github.com/c2corg/c2c_ui/pull/1998)
+- Bump prettier from 2.3.0 to 2.3.1 [#1991](https://github.com/c2corg/c2c_ui/pull/1991)
+- Bump snyk from 1.621.0 to 1.622.0 [#1990](https://github.com/c2corg/c2c_ui/pull/1990)
+- Bump eslint from 7.27.0 to 7.28.0 [#1989](https://github.com/c2corg/c2c_ui/pull/1989)
+- Bump core-js from 3.13.1 to 3.14.0 [#1988](https://github.com/c2corg/c2c_ui/pull/1988)
+- Bump ws from 6.2.1 to 6.2.2 [#1986](https://github.com/c2corg/c2c_ui/pull/1986)
+- Bump sass from 1.34.0 to 1.34.1 [#1983](https://github.com/c2corg/c2c_ui/pull/1983)
+- Bump snyk from 1.620.0 to 1.621.0 [#1982](https://github.com/c2corg/c2c_ui/pull/1982)
+
+### Other
+
+- Sorting cards in advanced search [#383](https://github.com/c2corg/c2c_ui/issues/383)
+- Feature: Remove height_diff_difficulties filter form hiking [#2036](https://github.com/c2corg/c2c_ui/issues/2036)
+
+## [v7.4.28](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.28)
 
 ### 🐞 Fixed bugs
 
@@ -29,6 +75,10 @@
 - Bump snyk from 1.608.0 to 1.613.0 [#1960](https://github.com/c2corg/c2c_ui/pull/1960)
 
 ## [v7.4.27](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.27)
+
+### ✨ New features and enhancements
+
+- Add a message after account creation  [#1940](https://github.com/c2corg/c2c_ui/issues/1940)
 
 ###  🏗 Chores
 
