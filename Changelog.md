@@ -5,6 +5,8 @@
 
 ### ✨ New features and enhancements
 
+- Sorting cards in advanced search [#383](https://github.com/c2corg/c2c_ui/issues/383)
+- Feature: Remove height_diff_difficulties filter form hiking [#2036](https://github.com/c2corg/c2c_ui/issues/2036)
 - Feature: Improve route search on outing creation [#819](https://github.com/c2corg/c2c_ui/issues/819)
 - Incorrect georef of outings [#957](https://github.com/c2corg/c2c_ui/issues/957)
 - Feature: Use the map to filter route propositions on outing's form [#1980](https://github.com/c2corg/c2c_ui/issues/1980)
@@ -46,10 +48,6 @@
 - Bump sass from 1.34.0 to 1.34.1 [#1983](https://github.com/c2corg/c2c_ui/pull/1983)
 - Bump snyk from 1.620.0 to 1.621.0 [#1982](https://github.com/c2corg/c2c_ui/pull/1982)
 
-### Other
-
-- Sorting cards in advanced search [#383](https://github.com/c2corg/c2c_ui/issues/383)
-- Feature: Remove height_diff_difficulties filter form hiking [#2036](https://github.com/c2corg/c2c_ui/issues/2036)
 
 ## [v7.4.28](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.28)
 
