@@ -1,12 +1,23 @@
 
 # Changelog
 
+## [v7.5.1](https://github.com/c2corg/c2c_ui/releases/tag/v7.5.1)
+
+### 🐞 Fixed bugs
+
+- Bug: margin is too big on documents [#2038](https://github.com/c2corg/c2c_ui/issues/2038)
+- Bug: first card in document list is croped on mobile [#2042](https://github.com/c2corg/c2c_ui/issues/2042)
+- Bug: map for document list on mobile is full width [#2043](https://github.com/c2corg/c2c_ui/issues/2043)
+
+###  🏗 Chores
+
+- Bump core-js from 3.15.0 to 3.15.1 [#2040](https://github.com/c2corg/c2c_ui/pull/2040)
+- Bump snyk from 1.639.0 to 1.641.0 [#2039](https://github.com/c2corg/c2c_ui/pull/2039)
+
 ## [v7.5.0](https://github.com/c2corg/c2c_ui/releases/tag/v7.5.0)
 
 ### ✨ New features and enhancements
 
-- Sorting cards in advanced search [#383](https://github.com/c2corg/c2c_ui/issues/383)
-- Feature: Remove height_diff_difficulties filter form hiking [#2036](https://github.com/c2corg/c2c_ui/issues/2036)
 - Feature: Improve route search on outing creation [#819](https://github.com/c2corg/c2c_ui/issues/819)
 - Incorrect georef of outings [#957](https://github.com/c2corg/c2c_ui/issues/957)
 - Feature: Use the map to filter route propositions on outing's form [#1980](https://github.com/c2corg/c2c_ui/issues/1980)
@@ -48,6 +59,10 @@
 - Bump sass from 1.34.0 to 1.34.1 [#1983](https://github.com/c2corg/c2c_ui/pull/1983)
 - Bump snyk from 1.620.0 to 1.621.0 [#1982](https://github.com/c2corg/c2c_ui/pull/1982)
 
+### Other
+
+- Sorting cards in advanced search [#383](https://github.com/c2corg/c2c_ui/issues/383)
+- Feature: Remove height_diff_difficulties filter form hiking [#2036](https://github.com/c2corg/c2c_ui/issues/2036)
 
 ## [v7.4.28](https://github.com/c2corg/c2c_ui/releases/tag/v7.4.28)
 
