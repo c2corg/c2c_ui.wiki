@@ -1,6 +1,70 @@
 
 # Changelog
 
+## [v7.5.2](https://github.com/c2corg/c2c_ui/releases/tag/v7.5.2)
+
+### ✨ New features and enhancements
+
+- Enhance map filtering action [#2067](https://github.com/c2corg/c2c_ui/issues/2067)
+- Feature: print external link raw urls [#2083](https://github.com/c2corg/c2c_ui/issues/2083)
+- Feature: on image page, display all outings, even those with quality=empty [#2093](https://github.com/c2corg/c2c_ui/issues/2093)
+
+### 🐞 Fixed bugs
+
+- Fix Google Analytics activation [#2062](https://github.com/c2corg/c2c_ui/issues/2062)
+- Bug: remove video blocks when printing a document [#2070](https://github.com/c2corg/c2c_ui/issues/2070)
+- Bug: create document - map does not display [#2084](https://github.com/c2corg/c2c_ui/issues/2084)
+- Bug: outings link in waypoint page is brokken [#2086](https://github.com/c2corg/c2c_ui/issues/2086)
+- Bug: Nofollow on some links, and <meta name="robots" content="noindex" /> in head [#2101](https://github.com/c2corg/c2c_ui/issues/2101)
+- Bug: elevation profile is not resized when the window is resized [#2113](https://github.com/c2corg/c2c_ui/issues/2113)
+- Handle window resize for elevation map [#2110](https://github.com/c2corg/c2c_ui/pull/2110)
+
+###  🏗 Chores
+
+- Bump snyk from 1.668.0 to 1.669.0 [#2111](https://github.com/c2corg/c2c_ui/pull/2111)
+- Bump snyk from 1.667.0 to 1.668.0 [#2108](https://github.com/c2corg/c2c_ui/pull/2108)
+- Bump snyk from 1.666.0 to 1.667.0 [#2107](https://github.com/c2corg/c2c_ui/pull/2107)
+- Bump actions/setup-node from 2.2.0 to 2.3.0 [#2106](https://github.com/c2corg/c2c_ui/pull/2106)
+- Bump date-fns from 2.22.1 to 2.23.0 [#2098](https://github.com/c2corg/c2c_ui/pull/2098)
+- Bump sass from 1.35.2 to 1.36.0 [#2097](https://github.com/c2corg/c2c_ui/pull/2097)
+- Bump snyk from 1.664.0 to 1.666.0 [#2096](https://github.com/c2corg/c2c_ui/pull/2096)
+- Bump swiper from 6.7.5 to 6.8.0 [#2095](https://github.com/c2corg/c2c_ui/pull/2095)
+- Bump vue-slider-component from 3.2.13 to 3.2.14 [#2094](https://github.com/c2corg/c2c_ui/pull/2094)
+- Bump snyk from 1.663.0 to 1.664.0 [#2092](https://github.com/c2corg/c2c_ui/pull/2092)
+- Bump eslint-plugin-vue from 7.13.0 to 7.14.0 [#2091](https://github.com/c2corg/c2c_ui/pull/2091)
+- Bump snyk from 1.662.0 to 1.663.0 [#2090](https://github.com/c2corg/c2c_ui/pull/2090)
+- Bump docker/metadata-action from 3.4.0 to 3.4.1 [#2089](https://github.com/c2corg/c2c_ui/pull/2089)
+- Bump eslint from 7.30.0 to 7.31.0 [#2088](https://github.com/c2corg/c2c_ui/pull/2088)
+- Bump snyk from 1.661.0 to 1.662.0 [#2081](https://github.com/c2corg/c2c_ui/pull/2081)
+- Bump ol from 6.6.0 to 6.6.1 [#2080](https://github.com/c2corg/c2c_ui/pull/2080)
+- Bump snyk from 1.658.0 to 1.661.0 [#2078](https://github.com/c2corg/c2c_ui/pull/2078)
+- Bump ol from 6.5.0 to 6.6.0 [#2075](https://github.com/c2corg/c2c_ui/pull/2075)
+- Bump docker/metadata-action from 3.3.0 to 3.4.0 [#2076](https://github.com/c2corg/c2c_ui/pull/2076)
+- Bump snyk from 1.657.0 to 1.658.0 [#2074](https://github.com/c2corg/c2c_ui/pull/2074)
+- Bump sass from 1.35.1 to 1.35.2 [#2069](https://github.com/c2corg/c2c_ui/pull/2069)
+- Bump snyk from 1.655.0 to 1.657.0 [#2068](https://github.com/c2corg/c2c_ui/pull/2068)
+- Bump husky from 7.0.0 to 7.0.1 [#2065](https://github.com/c2corg/c2c_ui/pull/2065)
+- Bump eslint-plugin-vue from 7.12.1 to 7.13.0 [#2064](https://github.com/c2corg/c2c_ui/pull/2064)
+- Bump snyk from 1.653.0 to 1.655.0 [#2063](https://github.com/c2corg/c2c_ui/pull/2063)
+- Bump actions/setup-node from 2.1.5 to 2.2.0 [#2060](https://github.com/c2corg/c2c_ui/pull/2060)
+- Bump eslint from 7.29.0 to 7.30.0 [#2061](https://github.com/c2corg/c2c_ui/pull/2061)
+- Bump snyk from 1.652.0 to 1.653.0 [#2057](https://github.com/c2corg/c2c_ui/pull/2057)
+- Bump husky from 6.0.0 to 7.0.0 [#2055](https://github.com/c2corg/c2c_ui/pull/2055)
+- Bump swiper from 6.7.1 to 6.7.5 [#2056](https://github.com/c2corg/c2c_ui/pull/2056)
+- Bump snyk from 1.650.0 to 1.652.0 [#2054](https://github.com/c2corg/c2c_ui/pull/2054)
+- Bump core-js from 3.15.1 to 3.15.2 [#2053](https://github.com/c2corg/c2c_ui/pull/2053)
+- Bump snyk from 1.646.0 to 1.650.0 [#2051](https://github.com/c2corg/c2c_ui/pull/2051)
+- Bump prettier from 2.3.1 to 2.3.2 [#2050](https://github.com/c2corg/c2c_ui/pull/2050)
+- Bump snyk from 1.645.0 to 1.646.0 [#2049](https://github.com/c2corg/c2c_ui/pull/2049)
+- Bump eslint-plugin-vue from 7.11.1 to 7.12.1 [#2048](https://github.com/c2corg/c2c_ui/pull/2048)
+- Bump snyk from 1.643.0 to 1.645.0 [#2047](https://github.com/c2corg/c2c_ui/pull/2047)
+- Bump snyk from 1.641.0 to 1.643.0 [#2046](https://github.com/c2corg/c2c_ui/pull/2046)
+- Bump swiper from 6.7.0 to 6.7.1 [#2045](https://github.com/c2corg/c2c_ui/pull/2045)
+
+### Other
+
+- Feature: display map with associated waypoints on books page [#2100](https://github.com/c2corg/c2c_ui/issues/2100)
+
 ## [v7.5.1](https://github.com/c2corg/c2c_ui/releases/tag/v7.5.1)
 
 ### 🐞 Fixed bugs
