@@ -1,6 +1,27 @@
 
 # Changelog
 
+## [v7.5.5](https://github.com/c2corg/c2c_ui/releases/tag/v7.5.5)
+
+###  🏗 Chores
+
+- Bump date-fns from 2.23.0 to 2.24.0 [#2224](https://github.com/c2corg/c2c_ui/pull/2224)
+- Bump eslint-plugin-vue from 7.17.0 to 7.18.0 [#2223](https://github.com/c2corg/c2c_ui/pull/2223)
+- Bump snyk from 1.716.0 to 1.717.0 [#2222](https://github.com/c2corg/c2c_ui/pull/2222)
+- Bump sass from 1.41.0 to 1.41.1 [#2221](https://github.com/c2corg/c2c_ui/pull/2221)
+- Bump snyk from 1.715.0 to 1.716.0 [#2219](https://github.com/c2corg/c2c_ui/pull/2219)
+- Bump prettier from 2.4.0 to 2.4.1 [#2217](https://github.com/c2corg/c2c_ui/pull/2217)
+- Bump snyk from 1.713.0 to 1.715.0 [#2216](https://github.com/c2corg/c2c_ui/pull/2216)
+- Bump sass from 1.39.2 to 1.41.0 [#2215](https://github.com/c2corg/c2c_ui/pull/2215)
+- Bump sass from 1.39.2 to 1.40.1 [#2213](https://github.com/c2corg/c2c_ui/pull/2213)
+- Bump snyk from 1.709.0 to 1.713.0 [#2212](https://github.com/c2corg/c2c_ui/pull/2212)
+- Bump snyk from 1.704.0 to 1.709.0 [#2211](https://github.com/c2corg/c2c_ui/pull/2211)
+- Bump sass from 1.39.0 to 1.39.2 [#2209](https://github.com/c2corg/c2c_ui/pull/2209)
+
+### Other
+
+- Concours photo sophie 2021 [#2229](https://github.com/c2corg/c2c_ui/issues/2229)
+
 ## [v7.5.4](https://github.com/c2corg/c2c_ui/releases/tag/v7.5.4)
 
 ## [v7.5.3](https://github.com/c2corg/c2c_ui/releases/tag/v7.5.3)
