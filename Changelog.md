@@ -1,6 +1,14 @@
 
 # Changelog
 
+## [v7.5.6](https://github.com/c2corg/c2c_ui/releases/tag/v7.5.6)
+
+###  🏗 Chores
+
+- Bump sass from 1.41.1 to 1.42.0 [#2231](https://github.com/c2corg/c2c_ui/pull/2231)
+- Bump core-js from 3.17.3 to 3.18.0 [#2226](https://github.com/c2corg/c2c_ui/pull/2226)
+- Bump d3 from 7.0.1 to 7.0.3 [#2227](https://github.com/c2corg/c2c_ui/pull/2227)
+
 ## [v7.5.5](https://github.com/c2corg/c2c_ui/releases/tag/v7.5.5)
 
 ###  🏗 Chores
