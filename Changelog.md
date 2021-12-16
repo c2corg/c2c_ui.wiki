@@ -1,6 +1,19 @@
 
 # Changelog
 
+## [v7.6.1](https://github.com/c2corg/c2c_ui/releases/tag/v7.6.1)
+
+### 🐞 Fixed bugs
+
+- Bug: Copyright licence for pictures [#2314](https://github.com/c2corg/c2c_ui/issues/2314)
+
+###  🏗 Chores
+
+- Bump snyk from 1.788.0 to 1.793.0 [#2400](https://github.com/c2corg/c2c_ui/pull/2400)
+- Bump sass from 1.44.0 to 1.45.0 [#2403](https://github.com/c2corg/c2c_ui/pull/2403)
+- Bump core-js from 3.19.3 to 3.20.0 [#2401](https://github.com/c2corg/c2c_ui/pull/2401)
+- Bump eslint from 7.32.0 to 8.4.1 [#2399](https://github.com/c2corg/c2c_ui/pull/2399)
+
 ## [v7.6.0](https://github.com/c2corg/c2c_ui/releases/tag/v7.6.0)
 
 ### ✨ New features and enhancements
