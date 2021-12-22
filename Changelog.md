@@ -1,6 +1,19 @@
 
 # Changelog
 
+## [v7.6.2](https://github.com/c2corg/c2c_ui/releases/tag/v7.6.2)
+
+### 🐞 Fixed bugs
+
+- Bug: image information is not available [#2410](https://github.com/c2corg/c2c_ui/issues/2410)
+
+###  🏗 Chores
+
+- Bump snyk from 1.797.0 to 1.806.0 [#2414](https://github.com/c2corg/c2c_ui/pull/2414)
+- Bump sass from 1.45.0 to 1.45.1 [#2413](https://github.com/c2corg/c2c_ui/pull/2413)
+- Bump snyk from 1.794.0 to 1.797.0 [#2409](https://github.com/c2corg/c2c_ui/pull/2409)
+- Bump snyk from 1.793.0 to 1.794.0 [#2407](https://github.com/c2corg/c2c_ui/pull/2407)
+
 ## [v7.6.1](https://github.com/c2corg/c2c_ui/releases/tag/v7.6.1)
 
 ### 🐞 Fixed bugs
