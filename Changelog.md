@@ -1,6 +1,22 @@
 
 # Changelog
 
+## [v7.6.3](https://github.com/c2corg/c2c_ui/releases/tag/v7.6.3)
+
+### 🐞 Fixed bugs
+
+- Bug: Safari GPX / KML export [#2427](https://github.com/c2corg/c2c_ui/issues/2427)
+
+###  🏗 Chores
+
+- Bump snyk from 1.809.0 to 1.811.0 [#2426](https://github.com/c2corg/c2c_ui/pull/2426)
+- Bump date-fns from 2.27.0 to 2.28.0 [#2425](https://github.com/c2corg/c2c_ui/pull/2425)
+- Bump eslint-plugin-prettier from 3.4.1 to 4.0.0 [#2424](https://github.com/c2corg/c2c_ui/pull/2424)
+- Bump @vue/eslint-config-prettier from 6.0.0 to 7.0.0 [#2418](https://github.com/c2corg/c2c_ui/pull/2418)
+- Bump snyk from 1.806.0 to 1.809.0 [#2420](https://github.com/c2corg/c2c_ui/pull/2420)
+- Bump core-js from 3.20.0 to 3.20.1 [#2419](https://github.com/c2corg/c2c_ui/pull/2419)
+- Bump pretty-quick from 3.1.2 to 3.1.3 [#2417](https://github.com/c2corg/c2c_ui/pull/2417)
+
 ## [v7.6.2](https://github.com/c2corg/c2c_ui/releases/tag/v7.6.2)
 
 ### 🐞 Fixed bugs
