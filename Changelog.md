@@ -1,6 +1,30 @@
 
 # Changelog
 
+## [v7.6.4](https://github.com/c2corg/c2c_ui/releases/tag/v7.6.4)
+
+### 🐞 Fixed bugs
+
+- Outdated CSS and performance improvements [#2194](https://github.com/c2corg/c2c_ui/issues/2194)
+- Bug: Climbing indoor : remove routes [#2313](https://github.com/c2corg/c2c_ui/issues/2313)
+- Bug: map not centered after area link [#2353](https://github.com/c2corg/c2c_ui/issues/2353)
+
+###  🏗 Chores
+
+- Bump eslint-plugin-vue from 7.20.0 to 8.2.0 [#2443](https://github.com/c2corg/c2c_ui/pull/2443)
+- Bump snyk from 1.816.0 to 1.817.0 [#2445](https://github.com/c2corg/c2c_ui/pull/2445)
+- Bump snyk from 1.814.0 to 1.816.0 [#2442](https://github.com/c2corg/c2c_ui/pull/2442)
+- Bump snyk from 1.812.0 to 1.814.0 [#2439](https://github.com/c2corg/c2c_ui/pull/2439)
+- Bump actions/setup-node from 2.5.0 to 2.5.1 [#2440](https://github.com/c2corg/c2c_ui/pull/2440)
+- Bump core-js from 3.20.1 to 3.20.2 [#2438](https://github.com/c2corg/c2c_ui/pull/2438)
+- Bump sass from 1.45.1 to 1.45.2 [#2437](https://github.com/c2corg/c2c_ui/pull/2437)
+- Bump eslint-plugin-promise from 5.2.0 to 6.0.0 [#2436](https://github.com/c2corg/c2c_ui/pull/2436)
+- Bump eslint-plugin-import from 2.25.3 to 2.25.4 [#2435](https://github.com/c2corg/c2c_ui/pull/2435)
+- Bump sass from 1.45.1 to 1.45.2 [#2431](https://github.com/c2corg/c2c_ui/pull/2431)
+- Bump snyk from 1.812.0 to 1.813.0 [#2430](https://github.com/c2corg/c2c_ui/pull/2430)
+- Bump snyk from 1.811.0 to 1.812.0 [#2428](https://github.com/c2corg/c2c_ui/pull/2428)
+- Bump ol from 6.9.0 to 6.10.0 [#2429](https://github.com/c2corg/c2c_ui/pull/2429)
+
 ## [v7.6.3](https://github.com/c2corg/c2c_ui/releases/tag/v7.6.3)
 
 ### 🐞 Fixed bugs
