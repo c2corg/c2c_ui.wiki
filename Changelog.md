@@ -1,6 +1,8 @@
 
 # Changelog
 
+## [v7.6.6](https://github.com/c2corg/c2c_ui/releases/tag/v7.6.6)
+
 ## [v7.6.5](https://github.com/c2corg/c2c_ui/releases/tag/v7.6.5)
 
 ### 🐞 Fixed bugs
