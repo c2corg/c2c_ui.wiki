@@ -1,6 +1,12 @@
 
 # Changelog
 
+## [v7.6.5](https://github.com/c2corg/c2c_ui/releases/tag/v7.6.5)
+
+### 🐞 Fixed bugs
+
+- Bug: #2353 with number instead of string [#2447](https://github.com/c2corg/c2c_ui/issues/2447)
+
 ## [v7.6.4](https://github.com/c2corg/c2c_ui/releases/tag/v7.6.4)
 
 ### 🐞 Fixed bugs
