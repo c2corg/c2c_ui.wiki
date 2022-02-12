@@ -1,6 +1,65 @@
 
 # Changelog
 
+## [v7.6.7](https://github.com/c2corg/c2c_ui/releases/tag/v7.6.7)
+
+### ✨ New features and enhancements
+
+- Feature: Add slovenian language for UI [#2334](https://github.com/c2corg/c2c_ui/issues/2334)
+- Feature: center map on waypoint proximity when filtering routes on waypoint page [#2448](https://github.com/c2corg/c2c_ui/issues/2448)
+- Feature: Helloasso link [#2462](https://github.com/c2corg/c2c_ui/issues/2462)
+- Feature: Add a link in SideMenu to c2c Youtube portal [#2464](https://github.com/c2corg/c2c_ui/issues/2464)
+- Change link to Helloasso [#2463](https://github.com/c2corg/c2c_ui/pull/2463)
+
+### 🐞 Fixed bugs
+
+- Bug: GPX with no time are not displayed [#2473](https://github.com/c2corg/c2c_ui/issues/2473)
+- Bug: creating an outing and uploading a GPX file does not propose routes [#2490](https://github.com/c2corg/c2c_ui/issues/2490)
+- Bug: error 400 when fetching Swisstopo slope layer [#2493](https://github.com/c2corg/c2c_ui/issues/2493)
+- Pas d'affichage de fond de carte sur la recherche topoguide avec région [#2522](https://github.com/c2corg/c2c_ui/issues/2522)
+
+###  🏗 Chores
+
+- Bump snyk from 1.849.0 to 1.852.0 [#2536](https://github.com/c2corg/c2c_ui/pull/2536)
+- Bump follow-redirects from 1.14.7 to 1.14.8 [#2537](https://github.com/c2corg/c2c_ui/pull/2537)
+- Bump @fortawesome/fontawesome-svg-core from 1.2.36 to 1.3.0 [#2530](https://github.com/c2corg/c2c_ui/pull/2530)
+- Bump @fortawesome/free-solid-svg-icons from 5.15.4 to 6.0.0 [#2529](https://github.com/c2corg/c2c_ui/pull/2529)
+- Bump @fortawesome/free-brands-svg-icons from 5.15.4 to 6.0.0 [#2525](https://github.com/c2corg/c2c_ui/pull/2525)
+- Bump @fortawesome/fontawesome-free from 5.15.4 to 6.0.0 [#2528](https://github.com/c2corg/c2c_ui/pull/2528)
+- Bump @fortawesome/free-regular-svg-icons from 5.15.4 to 6.0.0 [#2524](https://github.com/c2corg/c2c_ui/pull/2524)
+- Bump snyk from 1.848.0 to 1.849.0 [#2526](https://github.com/c2corg/c2c_ui/pull/2526)
+- Bump eslint-plugin-vue from 8.4.0 to 8.4.1 [#2518](https://github.com/c2corg/c2c_ui/pull/2518)
+- Bump snyk from 1.845.0 to 1.848.0 [#2515](https://github.com/c2corg/c2c_ui/pull/2515)
+- Bump snyk from 1.844.0 to 1.845.0 [#2514](https://github.com/c2corg/c2c_ui/pull/2514)
+- Bump sass from 1.49.0 to 1.49.7 [#2512](https://github.com/c2corg/c2c_ui/pull/2512)
+- Bump sass from 1.49.0 to 1.49.6 [#2511](https://github.com/c2corg/c2c_ui/pull/2511)
+- Bump core-js from 3.20.3 to 3.21.0 [#2510](https://github.com/c2corg/c2c_ui/pull/2510)
+- Bump snyk from 1.842.0 to 1.844.0 [#2508](https://github.com/c2corg/c2c_ui/pull/2508)
+- Bump snyk from 1.840.0 to 1.842.0 [#2506](https://github.com/c2corg/c2c_ui/pull/2506)
+- Bump eslint-plugin-vue from 8.3.0 to 8.4.0 [#2500](https://github.com/c2corg/c2c_ui/pull/2500)
+- Bump snyk from 1.836.0 to 1.840.0 [#2502](https://github.com/c2corg/c2c_ui/pull/2502)
+- Bump snyk from 1.834.0 to 1.836.0 [#2492](https://github.com/c2corg/c2c_ui/pull/2492)
+- Bump snyk from 1.833.0 to 1.834.0 [#2486](https://github.com/c2corg/c2c_ui/pull/2486)
+- Bump sass from 1.48.0 to 1.49.0 [#2483](https://github.com/c2corg/c2c_ui/pull/2483)
+- Bump axios from 0.24.0 to 0.25.0 [#2482](https://github.com/c2corg/c2c_ui/pull/2482)
+- Bump snyk from 1.831.0 to 1.833.0 [#2481](https://github.com/c2corg/c2c_ui/pull/2481)
+- Bump bulma-switch from 2.0.0 to 2.0.4 [#2477](https://github.com/c2corg/c2c_ui/pull/2477)
+- Bump core-js from 3.20.2 to 3.20.3 [#2480](https://github.com/c2corg/c2c_ui/pull/2480)
+- Bump bulma-checkradio from 2.1.2 to 2.1.3 [#2478](https://github.com/c2corg/c2c_ui/pull/2478)
+- Bump snyk from 1.826.0 to 1.831.0 [#2476](https://github.com/c2corg/c2c_ui/pull/2476)
+- Bump ol from 6.11.0 to 6.12.0 [#2471](https://github.com/c2corg/c2c_ui/pull/2471)
+- Bump sass from 1.47.0 to 1.48.0 [#2469](https://github.com/c2corg/c2c_ui/pull/2469)
+- Bump eslint-plugin-vue from 8.2.0 to 8.3.0 [#2466](https://github.com/c2corg/c2c_ui/pull/2466)
+- Bump snyk from 1.824.0 to 1.826.0 [#2467](https://github.com/c2corg/c2c_ui/pull/2467)
+- Bump snyk from 1.821.0 to 1.824.0 [#2461](https://github.com/c2corg/c2c_ui/pull/2461)
+- Bump ol from 6.10.0 to 6.11.0 [#2458](https://github.com/c2corg/c2c_ui/pull/2458)
+- Bump snyk from 1.819.0 to 1.821.0 [#2457](https://github.com/c2corg/c2c_ui/pull/2457)
+- Bump sass from 1.46.0 to 1.47.0 [#2456](https://github.com/c2corg/c2c_ui/pull/2456)
+- Bump d3 from 7.2.1 to 7.3.0 [#2455](https://github.com/c2corg/c2c_ui/pull/2455)
+- Bump snyk from 1.818.0 to 1.819.0 [#2454](https://github.com/c2corg/c2c_ui/pull/2454)
+- Bump sass from 1.45.2 to 1.46.0 [#2450](https://github.com/c2corg/c2c_ui/pull/2450)
+- Bump snyk from 1.817.0 to 1.818.0 [#2449](https://github.com/c2corg/c2c_ui/pull/2449)
+
 ## [v7.6.6](https://github.com/c2corg/c2c_ui/releases/tag/v7.6.6)
 
 ## [v7.6.5](https://github.com/c2corg/c2c_ui/releases/tag/v7.6.5)
