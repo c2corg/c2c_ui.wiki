@@ -10,6 +10,7 @@
   * [Image viewers](https://github.com/c2corg/c2c_ui/wiki/Image-viewers)
   * [Add an icon](https://github.com/c2corg/c2c_ui/wiki/How-to-add-a-new-font-awesome-icon)
   * [Build icon](https://github.com/c2corg/c2c_ui/wiki/How-to-build-icon-compatible-with-fa-icon-component)
+  * [Add a new language](https://github.com/c2corg/c2c_ui/wiki/How-to-add-a-new-language-on-camptocamp)
   * [Use propertiesmixins.js](https://github.com/c2corg/c2c_ui/wiki/How-to-use-propertiesmixins-js)
   * [Good-to-knows](https://github.com/c2corg/c2c_ui/wiki/good-to-knows)
   * [Google SEO](https://github.com/c2corg/c2c_ui/wiki/google-search-bot)
