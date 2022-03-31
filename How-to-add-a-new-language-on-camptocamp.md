@@ -1,0 +1,13 @@
+The rules to add a new language to camptocamp are described in [this article](https://www.camptocamp.org/articles/1205788).
+
+# Add a new language for the UI
+The first step is to add the new language on Transifex. See the [Camptocamp Transifex Account](https://www.transifex.com/camptocamp-association/), and an [article](https://www.camptocamp.org/articles/1370078) on how to proceed as a translator.
+
+The second step is to retrieve these ongoing translations on Github. This should be done in the following file:
+https://github.com/c2corg/c2c_ui/blob/master/.github/workflows/retrieve-i18n.yml
+
+The next step is to add the language in the UI properly. You can inspired yourself from this [PR](https://github.com/c2corg/c2c_ui/pull/2013), and be carefull to distinguish locale that are available as content in the API, and the one that are just for the UI.
+
+Note that it is helpfull for translators to have access to the demo of the PR, to see what they are doing.
+
+# Add a new language in the API
