@@ -1,5 +1,31 @@
 # Changelog
 
+## [v7.6.15](https://github.com/c2corg/c2c_ui/releases/tag/v7.6.15)
+
+### ✨ New features and enhancements
+
+- Displaying the list of routes linked to a document grouped by activity [#2122](https://github.com/c2corg/c2c_ui/issues/2122)
+
+### 🐞 Fixed bugs
+
+- Bug: not possible to create an outing on today's date (grey - not possible to select) [#2689](https://github.com/c2corg/c2c_ui/issues/2689)
+
+###  🏗 Chores
+
+- Bump @snyk/protect from 1.1017.0 to 1.1019.0 [#2945](https://github.com/c2corg/c2c_ui/pull/2945)
+- Bump @snyk/protect from 1.1014.0 to 1.1017.0 [#2944](https://github.com/c2corg/c2c_ui/pull/2944)
+- Bump @snyk/protect from 1.1013.0 to 1.1014.0 [#2942](https://github.com/c2corg/c2c_ui/pull/2942)
+- Bump @snyk/protect from 1.1012.0 to 1.1013.0 [#2940](https://github.com/c2corg/c2c_ui/pull/2940)
+- Bump core-js from 3.25.2 to 3.25.3 [#2938](https://github.com/c2corg/c2c_ui/pull/2938)
+
+## [v7.6.14](https://github.com/c2corg/c2c_ui/releases/tag/v7.6.14)
+
+###  🏗 Chores
+
+- Bump @snyk/protect from 1.1011.0 to 1.1012.0 [#2934](https://github.com/c2corg/c2c_ui/pull/2934)
+- Bump sass from 1.54.9 to 1.55.0 [#2933](https://github.com/c2corg/c2c_ui/pull/2933)
+- Bump @snyk/protect from 1.1009.0 to 1.1011.0 [#2932](https://github.com/c2corg/c2c_ui/pull/2932)
+
 ## [v7.6.13](https://github.com/c2corg/c2c_ui/releases/tag/v7.6.13)
 
 ## [v7.6.12](https://github.com/c2corg/c2c_ui/releases/tag/v7.6.12)
