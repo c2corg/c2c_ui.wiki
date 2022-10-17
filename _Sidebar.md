@@ -20,6 +20,7 @@
   * [CSS concepts](https://github.com/c2corg/c2c_ui/wiki/css-logic)
 * 🤓 Admin
   * [Builds](https://github.com/c2corg/c2c_ui/wiki/build-environment)
+  * [Make a release](https://github.com/c2corg/c2c_ui/wiki/make-release)
   * [Upgrade production](https://github.com/c2corg/c2c_ui/wiki/upgrade-prod-server)
   * [Upgrade demo](https://github.com/c2corg/c2c_ui/wiki/Upgrade-demo-server)
 
