@@ -1,5 +1,34 @@
 # Changelog
 
+## [v7.6.17](https://github.com/c2corg/c2c_ui/releases/tag/v7.6.17)
+
+###  🏗 Chores
+
+- Use github auto-generated release notes [#2976](https://github.com/c2corg/c2c_ui/pull/2976)
+
+## [v7.6.16](https://github.com/c2corg/c2c_ui/releases/tag/v7.6.16)
+
+###  🏗 Chores
+
+- 📈 Update caniuse database [#2975](https://github.com/c2corg/c2c_ui/pull/2975)
+- Bump vue and vue-template-compiler [#2974](https://github.com/c2corg/c2c_ui/pull/2974)
+- Bump @snyk/protect from 1.1029.0 to 1.1032.0 [#2973](https://github.com/c2corg/c2c_ui/pull/2973)
+- Bump @snyk/protect from 1.1028.0 to 1.1029.0 [#2970](https://github.com/c2corg/c2c_ui/pull/2970)
+- Bump @snyk/protect from 1.1026.0 to 1.1028.0 [#2966](https://github.com/c2corg/c2c_ui/pull/2966)
+- Bump vue and vue-template-compiler [#2965](https://github.com/c2corg/c2c_ui/pull/2965)
+- Bump vue and vue-template-compiler [#2964](https://github.com/c2corg/c2c_ui/pull/2964)
+- Bump @snyk/protect from 1.1025.0 to 1.1026.0 [#2963](https://github.com/c2corg/c2c_ui/pull/2963)
+- Bump axios from 1.1.0 to 1.1.2 [#2961](https://github.com/c2corg/c2c_ui/pull/2961)
+- Bump @snyk/protect from 1.1024.0 to 1.1025.0 [#2960](https://github.com/c2corg/c2c_ui/pull/2960)
+- Bump @snyk/protect from 1.1022.0 to 1.1024.0 [#2957](https://github.com/c2corg/c2c_ui/pull/2957)
+- Bump axios from 1.0.0 to 1.1.0 [#2956](https://github.com/c2corg/c2c_ui/pull/2956)
+- Bump sass-loader from 13.0.2 to 13.1.0 [#2955](https://github.com/c2corg/c2c_ui/pull/2955)
+- Bump @snyk/protect from 1.1021.0 to 1.1022.0 [#2954](https://github.com/c2corg/c2c_ui/pull/2954)
+- Bump @snyk/protect from 1.1020.0 to 1.1021.0 [#2951](https://github.com/c2corg/c2c_ui/pull/2951)
+- Bump axios from 0.27.2 to 1.0.0 [#2950](https://github.com/c2corg/c2c_ui/pull/2950)
+- Bump @snyk/protect from 1.1019.0 to 1.1020.0 [#2949](https://github.com/c2corg/c2c_ui/pull/2949)
+- Bump core-js from 3.25.3 to 3.25.5 [#2948](https://github.com/c2corg/c2c_ui/pull/2948)
+
 ## [v7.6.15](https://github.com/c2corg/c2c_ui/releases/tag/v7.6.15)
 
 ### ✨ New features and enhancements
