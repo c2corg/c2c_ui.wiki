@@ -1,5 +1,7 @@
 # Changelog
 
+See <https://github.com/c2corg/c2c_ui/releases>. Only releases priori to v7.6.18 are listd below.
+
 ## [v7.6.17](https://github.com/c2corg/c2c_ui/releases/tag/v7.6.17)
 
 ###  🏗 Chores
