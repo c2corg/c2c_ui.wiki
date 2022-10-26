@@ -2,8 +2,7 @@
 
 * On `master` branch, run command `npm version (major|minor|patch)` to update `package(-lock).json` versions and create a tag.
 * Push tag
-* CI/CD process will automatically create the release from tag.
-* Once the release is published, edit it and use GitHub autogeneration.
+* CI/CD process will automatically create the release from tag and generate release notes.
 
 In order to produce nice release notes:
 * Assign labels to pull requests
