@@ -11,3 +11,5 @@ The next step is to add the language in the UI properly. You can inspired yourse
 Note that it is helpfull for translators to have access to the demo of the PR, to see what they are doing.
 
 # Add a new language in the API
+
+See for example https://github.com/c2corg/v6_api/pull/1127
