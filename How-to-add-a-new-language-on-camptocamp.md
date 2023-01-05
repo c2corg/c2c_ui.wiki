@@ -12,4 +12,4 @@ Note that it is helpfull for translators to have access to the demo of the PR, t
 
 # Add a new language in the API
 
-See for example https://github.com/c2corg/v6_api/pull/1127
+See for example the addition of [chinese](https://github.com/c2corg/v6_api/pull/1127) and [slovenian](https://github.com/c2corg/v6_api/commit/a81c98d3b8af20b5558afb012040529ce8ace740)
