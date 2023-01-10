@@ -12,4 +12,6 @@ Note that it is helpfull for translators to have access to the demo of the PR, t
 
 # Add a new language in the API
 
-See for example the addition of [chinese](https://github.com/c2corg/v6_api/pull/1127) and [slovenian](https://github.com/c2corg/v6_api/commit/a81c98d3b8af20b5558afb012040529ce8ace740)
+See for example the addition of [chinese](https://github.com/c2corg/v6_api/pull/1127) and [slovenian](https://github.com/c2corg/v6_api/commit/a81c98d3b8af20b5558afb012040529ce8ace740).
+
+Remember to translate also the automated email (see [this pull request](https://github.com/c2corg/v6_api/commit/be2d0a6c5aadc191aae779408fb8da0ab4947d4f)). 
