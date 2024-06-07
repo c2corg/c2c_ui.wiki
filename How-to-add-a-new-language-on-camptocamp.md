@@ -51,7 +51,7 @@ In order to add languages and permit ES to index the content :
             }
 2. Update indice mapping to produce the indexing based upon language settings
 
-"title_sl": {
+  "title_sl": {
 	"type": "text",
 	"index": false,
 	"fields": {
@@ -70,8 +70,8 @@ In order to add languages and permit ES to index the content :
 			"analyzer": "slovene_heavy"
 		}
 	}
-},
-"title_zh": {
+  },
+  "title_zh": {
 	"type": "text",
 	"index": false,
 	"fields": {
@@ -90,6 +90,6 @@ In order to add languages and permit ES to index the content :
 			"analyzer": "chinois_heavy"
 		}
 	}
-}
+  }
 
-Refresh the indice.
+3. Refresh the indice if it was not empty.
