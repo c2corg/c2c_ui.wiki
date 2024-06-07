@@ -51,45 +51,45 @@ In order to add languages and permit ES to index the content :
             }
 2. Update indice mapping to produce the indexing based upon language settings
 
-  "title_sl": {
-	"type": "text",
-	"index": false,
-	"fields": {
-		"ngram": {
+		"title_sl": {
 			"type": "text",
-			"analyzer": "index_ngram",
-			"search_analyzer": "search_ngram"
+			"index": false,
+			"fields": {
+				"ngram": {
+					"type": "text",
+					"analyzer": "index_ngram",
+					"search_analyzer": "search_ngram"
+				},
+				"raw": {
+					"type": "text",
+					"analyzer": "index_raw",
+					"search_analyzer": "search_raw"
+				},
+				"contentheavy": {
+					"type": "text",
+					"analyzer": "slovene_heavy"
+				}
+			}
 		},
-		"raw": {
+		"title_zh": {
 			"type": "text",
-			"analyzer": "index_raw",
-			"search_analyzer": "search_raw"
-		},
-		"contentheavy": {
-			"type": "text",
-			"analyzer": "slovene_heavy"
+			"index": false,
+			"fields": {
+				"ngram": {
+					"type": "text",
+					"analyzer": "index_ngram",
+					"search_analyzer": "search_ngram"
+				},
+				"raw": {
+					"type": "text",
+					"analyzer": "index_raw",
+					"search_analyzer": "search_raw"
+				},
+				"contentheavy": {
+					"type": "text",
+					"analyzer": "chinois_heavy"
+				}
+			}
 		}
-	}
-  },
-  "title_zh": {
-	"type": "text",
-	"index": false,
-	"fields": {
-		"ngram": {
-			"type": "text",
-			"analyzer": "index_ngram",
-			"search_analyzer": "search_ngram"
-		},
-		"raw": {
-			"type": "text",
-			"analyzer": "index_raw",
-			"search_analyzer": "search_raw"
-		},
-		"contentheavy": {
-			"type": "text",
-			"analyzer": "chinois_heavy"
-		}
-	}
-  }
 
 3. Refresh the indice if it was not empty.
