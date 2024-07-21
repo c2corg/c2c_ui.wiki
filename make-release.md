@@ -7,3 +7,5 @@
 In order to produce nice release notes:
 * Assign labels to pull requests
 * See [release.yml](https://github.com/c2corg/c2c_ui/blob/master/.github/release.yml) to define categories.
+
+To make a release from https://github.com, you can follow this doc : https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository
