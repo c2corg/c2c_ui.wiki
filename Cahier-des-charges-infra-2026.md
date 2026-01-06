@@ -58,9 +58,9 @@ Les playbooks devront être suffisemment flexibles pour permettre le partage de 
 
 * **Outil :** GitHub Actions avec **Self-Hosted Runner** (sur la VM Bridge).
 * **Workflow de déploiement :**
-* Déclenchement automatique sur l'environnement de Test à chaque push ou merge.
-* La CI de l'API (ou UI) déclenche le *Playbook App* en passant la version spécifique à déployer.
-* Le Runner exécute Ansible qui se connecte aux VMs cibles via le réseau privé.
+    * Déclenchement automatique sur l'environnement de Test à chaque push ou merge.
+    * La CI de l'API (ou UI) déclenche le *Playbook App* en passant la version spécifique à déployer.
+    * Le Runner exécute Ansible qui se connecte aux VMs cibles via le réseau privé.
 
 * **Mises à jour système :** Prévoir un mécanisme (playbook dédié ou tâche planifiée) pour assurer que les OS et paquets système restent à jour.
 
