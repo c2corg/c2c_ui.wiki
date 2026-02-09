@@ -77,7 +77,7 @@ Les playbooks devront être suffisemment flexibles pour permettre le partage de 
 
 ### 2.5 Monitoring & Maintenance
 
-* **Monitoring :** Stack **Prometheus + Grafana** (via Docker Compose) avec agents **Node Exporter** (OS) et **cAdvisor** (Docker) sur chaque nœud.
+* **Monitoring :** Stack **Prometheus + Grafana** (via Docker Compose) avec agents **Node Exporter** (OS) et **cAdvisor** (Docker) sur chaque nœud. Alertes typiques comme disque plein, expiration des certificats. Usage de Grafana Cloud Free Tier possible.
 * **Gestion Disque :** Rotation des logs Docker et tâche Cron de nettoyage (`docker system prune`) obligatoires.
 
 ### 2.6 Secrets
