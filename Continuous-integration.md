@@ -11,8 +11,9 @@ As now, CI/CD is not finished yet. Here is a list of task, unticked ones are not
   * [x] [Codacy](https://app.codacy.com/projects) checks
   * [x] [LGTM](https://lgtm.com/) checks
   * [x] Github static code checks
-  * [x] build and deploy on https://c2corg.github.io/c2c_ui/{branch-name}
+  * [x] build and deploy a test version on https://c2corg.github.io/c2c_ui/{branch-name}/ (see [Test versions](#test-versions-github-pages) below)
 * When a commit is made on `master` 
+  * [x] build and deploy on https://c2corg.github.io/c2c_ui/master/
   * [x] Run `messages:extract` task and send `.po` translation file to transifex
   * [ ] deploy on www.demov6.camptocamp.org
 * Once a day
@@ -25,4 +26,19 @@ As now, CI/CD is not finished yet. Here is a list of task, unticked ones are not
   * [ ] deploy on www.camptocamp.org
   * [ ] Send a message on camptocamp forum
   
-Note : a build list is available on https://c2corg.github.io/c2c_ui/. Only actives branches are shown, but all past branches are available.
+## Test versions (GitHub Pages)
+
+Each branch, pull request and release tag is built and published on GitHub Pages, so a change can be tried without installing anything:
+
+* **`master`**: https://c2corg.github.io/c2c_ui/master/
+* **A pull request**: `https://c2corg.github.io/c2c_ui/<branch-name>/`, the first `/` of the branch name being replaced by `-` (`feat/user-removal-requests` gives `feat-user-removal-requests`).
+* **The list of the available builds**: https://c2corg.github.io/c2c_ui/
+
+How it works:
+
+* The deployment of a pull request waits for the approval of a maintainer (GitHub environment `pr-preview`), since it publishes code that is not reviewed yet. Pushes on `master` and tags are deployed without approval.
+* No preview for pull requests from forks and for Dependabot.
+* The preview is removed when the pull request is merged or closed.
+* GitHub Pages is static: the URLs are not "pretty" (no server redirection), and the backend can be chosen from the navigation bar.
+
+Workflows: `.github/workflows/ci.yml` (job `github-pages`) and `.github/workflows/gh-pages-cleanup.yml`.
