@@ -1,3 +1,7 @@
+[![CI/CD](https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/architecture/ci-cd.png)](https://c2corg.github.io/v6_api/architecture/ci-cd.html)
+
+*Click a diagram to open its interactive version (zoom, search, details, links to the source code).* More diagrams: [[Architecture diagrams]].
+
 A good project comes with a good continuous integration/deployment.
 
 As now, CI/CD is not finished yet. Here is a list of task, unticked ones are not done.

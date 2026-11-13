@@ -1,5 +1,6 @@
 * 🏠 [Home](https://github.com/c2corg/c2c_ui/wiki)
 * 📋 [Changelog](https://github.com/c2corg/c2c_ui/wiki/Changelog)
+* 🗺️ [Architecture diagrams](https://github.com/c2corg/c2c_ui/wiki/Architecture-diagrams)
 * 🛠️ [Dev environment](https://github.com/c2corg/c2c_ui/wiki/development-environment)
 * 🎉 [Resolving issues](https://github.com/c2corg/c2c_ui/wiki/Resolving-Issues)
 * 🤖 [CI/CD](https://github.com/c2corg/c2c_ui/wiki/Continuous-integration)

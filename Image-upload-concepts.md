@@ -1,5 +1,9 @@
 # Image upload
 
+[![Images (c2c_images)](https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/architecture/images.png)](https://c2corg.github.io/v6_api/architecture/images.html)
+
+*Click a diagram to open its interactive version (zoom, search, details, links to the source code).* More diagrams: [[Architecture diagrams]].
+
 ### Client side
 
 the Vue [ImagesUploader :: startUpload](https://github.com/c2corg/c2c_ui/blob/c8a2f862c69d7178ca3452b2bddd13a786727e29/src/components/images-uploader/ImagesUploader.vue#L228) handles the upload lifecycle
