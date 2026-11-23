@@ -1,6 +1,6 @@
 The markers of the waypoints on the map of the site (`/map`), in the colours of their category. Inspired by the points of interest of [gpx.studio](https://gpx.studio); the icons stay those of Camptocamp, white on a disc.
 
-- Introduced by c2corg/c2c_ui#5215, the hut categories by c2corg/v6_api#2693.
+- Introduced by [c2c_ui#5215](https://github.com/c2corg/c2c_ui/pull/5215), the hut categories by [v6_api#2693](https://github.com/c2corg/v6_api/pull/2693).
 - Shown on `/map` by default; `/map?monochrome=true` draws them all in the orange of the site (`#F93`), as the other maps.
 - Defined in `src/components/map/map-documents.ts` (`CATEGORY_COLORS`, `WAYPOINT_CATEGORIES`, `SLEEP_LOOKS`, `waypointCategoryLook`).
 - The renderings below come from that code (`featureStyle`, compact markers, 3× their size on the map).
