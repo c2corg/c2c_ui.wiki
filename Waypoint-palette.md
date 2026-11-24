@@ -56,3 +56,66 @@ Green: the mountain. Blue: the water. Dark blue: the accesses served by public t
 | virtual | dark grey `#444444` | `waypoint/virtual` | <img src="https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/waypoint-palette/virtual.png" width="32" alt="virtual"> |
 | weather station | dark grey `#444444` | `waypoint/weather_station` | <img src="https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/waypoint-palette/weather_station.png" width="32" alt="weather station"> |
 | webcam | dark grey `#444444` | `waypoint/webcam` | <img src="https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/waypoint-palette/webcam.png" width="32" alt="webcam"> |
+
+
+---
+
+# En français
+
+## Où dormir
+
+Les refuges se distinguent par le `hut_category` fourni par l'API dans les listes de waypoints :
+
+- `wardened` : une capacité gardée, ou ouvert uniquement lorsqu'il est gardé (`accessible_when_wardened`). La plupart des refuges « toujours ouverts » sont des refuges gardés avec une pièce d'hiver.
+- `shelter` : sans couchage (capacité 0).
+- sinon, selon leur gestion : `always_accessible`, `no_warden`, `key_needed`.
+
+Rouge : un refuge ou un gîte avec des couchages. Jaune : un simple abri, ou une clé à récupérer. Sans `hut_category` (ancienne API), un refuge garde le jaune de la catégorie « Où dormir ».
+
+| Élément | Rendu |
+|---|---|
+| refuge, gardé (capacité gardée, ou ouvert uniquement lorsqu'il est gardé) | <img src="https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/waypoint-palette/hut-wardened.png" width="32" alt="refuge, gardé (capacité gardée, ou ouvert uniquement lorsqu'il est gardé)"> |
+| refuge, toujours ouvert, sans personnel | <img src="https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/waypoint-palette/hut-always_accessible.png" width="32" alt="refuge, toujours ouvert, sans personnel"> |
+| refuge, sans gardien | <img src="https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/waypoint-palette/hut-no_warden.png" width="32" alt="refuge, sans gardien"> |
+| refuge, clé nécessaire | <img src="https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/waypoint-palette/hut-key_needed.png" width="32" alt="refuge, clé nécessaire"> |
+| refuge sans couchage (capacité 0) | <img src="https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/waypoint-palette/hut-shelter.png" width="32" alt="refuge sans couchage (capacité 0)"> |
+| refuge, gestion inconnue | <img src="https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/waypoint-palette/hut-unknown.png" width="32" alt="refuge, gestion inconnue"> |
+| gîte | <img src="https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/waypoint-palette/gite.png" width="32" alt="gîte"> |
+| abri | <img src="https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/waypoint-palette/shelter.png" width="32" alt="abri"> |
+| bivouac | <img src="https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/waypoint-palette/bivouac.png" width="32" alt="bivouac"> |
+| aire de camping | <img src="https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/waypoint-palette/camp_site.png" width="32" alt="aire de camping"> |
+| camp de base | <img src="https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/waypoint-palette/base_camp.png" width="32" alt="camp de base"> |
+
+## Les autres waypoints
+
+- Vert : la montagne. 
+- Bleu clair : l'eau. 
+- Bleu foncé : les accès desservis par les transports en commun. 
+- Corail : l'alimentation. 
+- Rose : le parapente. 
+- Gris foncé : les autres (et les accès sans transports en commun, comme les parkings).
+
+| Élément | Rendu |
+|---|---|
+| escalade en salle | <img src="https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/waypoint-palette/climbing_indoor.png" width="32" alt="escalade en salle"> |
+| escalade en extérieur | <img src="https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/waypoint-palette/climbing_outdoor.png" width="32" alt="escalade en extérieur"> |
+| col | <img src="https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/waypoint-palette/pass.png" width="32" alt="col"> |
+| spot de slackline | <img src="https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/waypoint-palette/slackline_spot.png" width="32" alt="spot de slackline"> |
+| sommet | <img src="https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/waypoint-palette/summit.png" width="32" alt="sommet"> |
+| bisse | <img src="https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/waypoint-palette/bisse.png" width="32" alt="bisse"> |
+| canyon | <img src="https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/waypoint-palette/canyon.png" width="32" alt="canyon"> |
+| lac | <img src="https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/waypoint-palette/lake.png" width="32" alt="lac"> |
+| cascade | <img src="https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/waypoint-palette/waterfall.png" width="32" alt="cascade"> |
+| point d'eau | <img src="https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/waypoint-palette/waterpoint.png" width="32" alt="point d'eau"> |
+| accès desservi par les transports en commun | <img src="https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/waypoint-palette/access-transport.png" width="32" alt="accès desservi par les transports en commun"> |
+| produit local | <img src="https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/waypoint-palette/local_product.png" width="32" alt="produit local"> |
+| atterrissage parapente | <img src="https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/waypoint-palette/paragliding_landing.png" width="32" alt="atterrissage parapente"> |
+| décollage parapente | <img src="https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/waypoint-palette/paragliding_takeoff.png" width="32" alt="décollage parapente"> |
+| accès (sans transports en commun) | <img src="https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/waypoint-palette/access.png" width="32" alt="accès (sans transports en commun)"> |
+| grotte | <img src="https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/waypoint-palette/cave.png" width="32" alt="grotte"> |
+| lieu-dit | <img src="https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/waypoint-palette/locality.png" width="32" alt="lieu-dit"> |
+| divers | <img src="https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/waypoint-palette/misc.png" width="32" alt="divers"> |
+| virtuel | <img src="https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/waypoint-palette/virtual.png" width="32" alt="virtuel"> |
+| station météo | <img src="https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/waypoint-palette/weather_station.png" width="32" alt="station météo"> |
+| webcam | <img src="https://raw.githubusercontent.com/wiki/c2corg/c2c_ui/images/waypoint-palette/webcam.png" width="32" alt="webcam"> |
+
